@@ -1,11 +1,11 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-01T15:39:49.789Z",
+  "asOfUtc": "2026-12-01T16:45:48.467Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 136831676,
+  "snapshotBlock": 136840468,
   "snapshotBlocks": {
-    "bsc": 136831676,
-    "base": 64746067
+    "bsc": 136840468,
+    "base": 64765859
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
@@ -14,34 +14,10 @@
     {
       "symbol": "STBL",
       "chain": "bsc",
-      "address": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
-      "ownerVerified": false,
-      "receiptNetUSDApprox": 12588.15,
-      "balanceSnapshotUSDApprox": 12588.15,
-      "txProof": [
-        {
-          "tx": "0x449aab70d3d90ad37f47e5631d103390c7ada3d848b455f9180437fce9c040e1",
-          "block": 136830724,
-          "logIndex": 119,
-          "from": "0x76801132a22801640284cd67f7dd41fed2926b6a",
-          "to": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
-          "raw": "643237000000000000000000"
-        }
-      ],
-      "firstDetectedUtc": "2026-12-01T15:39:49.789Z",
-      "blockWindow": {
-        "from": 136828403,
-        "to": 136831529
-      },
-      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
-    },
-    {
-      "symbol": "STBL",
-      "chain": "bsc",
       "address": "0xaa58d64f9ca0d6436f903a4d590ad8e5982c8030",
       "ownerVerified": false,
       "receiptNetUSDApprox": 51697.82,
-      "balanceSnapshotUSDApprox": 115432.42,
+      "balanceSnapshotUSDApprox": 115904.29,
       "txProof": [
         {
           "tx": "0x80381e3d9c37312af8174d443fd6ad7e8d0b7fce6273ba33814a6222acdd7878",
@@ -52,7 +28,7 @@
           "raw": "2648454110140000000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-01T15:39:49.789Z",
+      "firstDetectedUtc": "2026-12-01T16:45:48.467Z",
       "blockWindow": {
         "from": 136633754,
         "to": 136637021
@@ -62,10 +38,34 @@
     {
       "symbol": "TRUST",
       "chain": "base",
+      "address": "0xd86cadb414171d1155aa88076504763f7de32805",
+      "ownerVerified": false,
+      "receiptNetUSDApprox": 13067.49,
+      "balanceSnapshotUSDApprox": 240505.14,
+      "txProof": [
+        {
+          "tx": "0xbee29e559b1c2a9b43c75a471911b029a0b84bce69c25cf7515e53aa674be2d6",
+          "block": 64763584,
+          "logIndex": 33,
+          "from": "0x3f45d8b9fd9e0c9759f1c61da467e677765d36d6",
+          "to": "0xd86cadb414171d1155aa88076504763f7de32805",
+          "raw": "226394530000000000000000"
+        }
+      ],
+      "firstDetectedUtc": "2026-12-01T16:45:48.467Z",
+      "blockWindow": {
+        "from": 64759851,
+        "to": 64765855
+      },
+      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
+    },
+    {
+      "symbol": "TRUST",
+      "chain": "base",
       "address": "0xecd3b4b7fd0bc9f52335f29a3e007453de07d2b9",
       "ownerVerified": false,
       "receiptNetUSDApprox": 12571.71,
-      "balanceSnapshotUSDApprox": 13066.37,
+      "balanceSnapshotUSDApprox": 13467.69,
       "txProof": [
         {
           "tx": "0x5e5ba1bae4dbdb2b05c9077da62dd4b4a682d5e33a5761b78c2015e211f6a1a7",
@@ -76,7 +76,7 @@
           "raw": "233328040000000000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-01T15:39:49.789Z",
+      "firstDetectedUtc": "2026-12-01T16:45:48.467Z",
       "blockWindow": {
         "from": 64687940,
         "to": 64693942
@@ -85,27 +85,45 @@
     }
   ],
   "counts": {
-    "newRecipients": 48,
+    "newRecipients": 41,
     "oneShotLargeEoaReceipts": 3,
-    "trackedEOAs": 113,
-    "contractCandidatesSkipped": 37,
-    "codeReads": 89,
+    "trackedEOAs": 122,
+    "contractCandidatesSkipped": 28,
+    "codeReads": 96,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
-    "excludedKnownCustodyCandidates": 2
+    "excludedKnownCustodyCandidates": 5
   },
   "excludedRecipientRoles": [
     {
-      "symbol": "LIGHT",
+      "symbol": "COLLECT",
       "chain": "bsc",
-      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
-      "reason": "KNOWN_LABELED_CEX_ADDRESS"
+      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "APR",
+      "chain": "bsc",
+      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "CYS",
+      "chain": "bsc",
+      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
     },
     {
       "symbol": "BSB",
       "chain": "bsc",
       "address": "0x238a358808379702088667322f80ac48bad5e6c4",
       "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "TRUST",
+      "chain": "base",
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "reason": "BSC_EXCHANGE_TAG_CANNOT_BE_REUSED_ON_BASE_OWNERSHIP_UNVERIFIED"
     }
   ],
   "caveats": [
