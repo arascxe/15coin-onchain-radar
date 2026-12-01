@@ -1,6 +1,6 @@
 {
   "schema": "15coin-evidence-coverage-v1",
-  "asOfUtc": "2026-12-01T06:00:05.410Z",
+  "asOfUtc": "2026-12-01T06:32:42.406Z",
   "status": "LIVE_SNAPSHOT_WITH_KNOWN_LIMITS",
   "objective": "Evidence review and data coverage for exactly 15 symbols; NO validated 5x/10x predictor or trading signal",
   "meaning": "All coverage fields explicitly typed. UNKNOWN never equals no movement or verified preparation.",
@@ -9,7 +9,7 @@
     "ohlcv": 14,
     "exchangeLabeledWalletSnapshot": 15,
     "exchangeWalletDeltaComparable": 15,
-    "labeledWalletBalanceDecline": 1,
+    "labeledWalletBalanceDecline": 2,
     "poolBalanceSnapshot": 10,
     "takerTape15mComplete": 10,
     "orderbookSnapshot": 12,
@@ -19,22 +19,22 @@
     "verifiedCexOutflow": 0,
     "independentSpotBuyReview": 0,
     "decisions": {
-      "ONCHAIN_PREPARATION_REVIEW_NOT_PROVEN": 2,
-      "NO_VERIFIED_EARLY_SIGNAL": 12,
-      "DATA_INCOMPLETE": 1
+      "NO_VERIFIED_EARLY_SIGNAL": 13,
+      "DATA_INCOMPLETE": 1,
+      "ONCHAIN_PREPARATION_REVIEW_NOT_PROVEN": 1
     }
   },
   "coins": [
     {
       "symbol": "ON",
-      "decision": "ONCHAIN_PREPARATION_REVIEW_NOT_PROVEN",
-      "preparationStage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "decision": "NO_VERIFIED_EARLY_SIGNAL",
+      "preparationStage": "P0_NO_PREPARATION_EVIDENCE",
       "signalResearchOnly": true,
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
         "exchangeWalletDeltaComparable": true,
-        "labeledWalletBalanceDecline": false,
+        "labeledWalletBalanceDecline": true,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": true,
         "orderbookSnapshot": true,
@@ -48,31 +48,28 @@
       "venue": "Gate Spot ON_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.10033,
-        "change24hPct": 4.185,
-        "rvol15m": 0.363,
-        "last15mBuysUSD": 2392.97,
-        "last15mSellsUSD": 1724.92,
-        "askDepth2pctUSD": 1995.62,
+        "priceUSDT": 0.1005,
+        "change24hPct": 5.778,
+        "rvol15m": 0.558,
+        "last15mBuysUSD": 1317.94,
+        "last15mSellsUSD": 2551.51,
+        "askDepth2pctUSD": 1934.04,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
-        "netLpRemovalPositions": 1,
-        "evidenceCodes": [
-          "DEX_POOL_INVENTORY_DECLINE",
-          "NET_LP_POSITION_REMOVAL"
-        ],
+        "netLpRemovalPositions": 0,
+        "evidenceCodes": [],
         "exchangeLabeledWalletChanges": [
           {
             "exchange": "Gate",
             "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "deltaToken": -5389.9,
+            "deltaUSDAtCurrentPrice": -541.68,
+            "movement": "LABELED_BALANCE_DECREASE",
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -80,24 +77,25 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
       "limitations": [
+        "LABELED_WALLET_BALANCE_DECREASE_NOT_PROOF_OF_TOTAL_CEX_OUTFLOW",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:56:40.214Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:26:52.386Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -123,16 +121,16 @@
       "venue": "Gate Spot DOS_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.07379,
-        "change24hPct": 6.587,
-        "rvol15m": 0.699,
-        "last15mBuysUSD": 665.92,
-        "last15mSellsUSD": 722.68,
-        "askDepth2pctUSD": 6638.74,
+        "priceUSDT": 0.07325,
+        "change24hPct": 5.593,
+        "rvol15m": 0.389,
+        "last15mBuysUSD": 288.11,
+        "last15mSellsUSD": 84.18,
+        "askDepth2pctUSD": 6429.18,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -143,8 +141,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -152,8 +150,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -164,12 +162,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:55:10.270Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:21:18.935Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -195,16 +193,16 @@
       "venue": "Gate Spot HANA_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.016621,
-        "change24hPct": 8.798,
-        "rvol15m": 1.911,
-        "last15mBuysUSD": 5126.51,
-        "last15mSellsUSD": 857.37,
-        "askDepth2pctUSD": 520.05,
+        "priceUSDT": 0.01631,
+        "change24hPct": 4.995,
+        "rvol15m": 1.263,
+        "last15mBuysUSD": 1013.75,
+        "last15mSellsUSD": 513.41,
+        "askDepth2pctUSD": 1002.76,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -212,11 +210,11 @@
           {
             "exchange": "Gate",
             "trackedWallets": 2,
-            "deltaToken": 94535.301572,
-            "deltaUSDAtCurrentPrice": 1571.27,
-            "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "deltaToken": 0,
+            "deltaUSDAtCurrentPrice": 0,
+            "movement": "UNCHANGED",
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -224,8 +222,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -236,12 +234,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:56:59.600Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:27:51.480Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -267,16 +265,16 @@
       "venue": "Bitget Spot COLLECTUSDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.02726,
-        "change24hPct": -7.402,
-        "rvol15m": 0.012,
-        "last15mBuysUSD": 0,
-        "last15mSellsUSD": 1651.21,
-        "askDepth2pctUSD": 19981.86,
+        "priceUSDT": 0.027155,
+        "change24hPct": -7.191,
+        "rvol15m": 0.801,
+        "last15mBuysUSD": 2546.94,
+        "last15mSellsUSD": 3440.93,
+        "askDepth2pctUSD": 19094.43,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -287,8 +285,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -296,8 +294,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -309,18 +307,18 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:56:26.265Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:28:46.732Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
       "symbol": "LIGHT",
       "decision": "NO_VERIFIED_EARLY_SIGNAL",
-      "preparationStage": "LATE_ACTIVITY_NOT_EARLY",
+      "preparationStage": "P0_NO_PREPARATION_EVIDENCE",
       "signalResearchOnly": true,
       "coverage": {
         "ohlcv": true,
@@ -340,41 +338,39 @@
       "venue": "Gate Spot LIGHT_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.28237,
-        "change24hPct": 30.576,
-        "rvol15m": 29.489,
-        "last15mBuysUSD": 5549.73,
-        "last15mSellsUSD": 7868.01,
-        "askDepth2pctUSD": 2956.67,
+        "priceUSDT": 0.26384,
+        "change24hPct": 21.776,
+        "rvol15m": 23.579,
+        "last15mBuysUSD": 21751.78,
+        "last15mSellsUSD": 7875.72,
+        "askDepth2pctUSD": 3040.96,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
-          "DEX_POOL_INVENTORY_DECLINE",
-          "WATCHED_ADDRESS_BALANCE_CHANGE",
-          "SPOT_FIRST_IGNITION_CANDIDATE"
+          "INDEPENDENT_GATE_SPOT_TAKER_BUY"
         ],
         "exchangeLabeledWalletChanges": [
           {
             "exchange": "Gate",
             "trackedWallets": 2,
-            "deltaToken": -31295.710918,
-            "deltaUSDAtCurrentPrice": -8836.97,
+            "deltaToken": -4203.145255,
+            "deltaUSDAtCurrentPrice": -1108.96,
             "movement": "LABELED_BALANCE_DECREASE",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
             "trackedWallets": 2,
-            "deltaToken": -5922.415412,
-            "deltaUSDAtCurrentPrice": -1672.31,
+            "deltaToken": -2084.065072,
+            "deltaUSDAtCurrentPrice": -549.86,
             "movement": "LABELED_BALANCE_DECREASE",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -386,12 +382,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:56:48.187Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:28:51.425Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -417,16 +413,16 @@
       "venue": "Bitget Spot APRUSDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.03019,
-        "change24hPct": -0.593,
-        "rvol15m": 1.355,
-        "last15mBuysUSD": 719.48,
-        "last15mSellsUSD": 961.86,
-        "askDepth2pctUSD": 16187.34,
+        "priceUSDT": 0.03018,
+        "change24hPct": -0.495,
+        "rvol15m": 0.907,
+        "last15mBuysUSD": 581.73,
+        "last15mSellsUSD": 205.26,
+        "askDepth2pctUSD": 15548.22,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -437,8 +433,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -446,8 +442,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -459,12 +455,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:57:02.250Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:28:59.586Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -490,8 +486,8 @@
       "venue": "Gate Spot IN_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.02109,
-        "change24hPct": -0.378,
+        "priceUSDT": 0.02118,
+        "change24hPct": 1.146,
         "rvol15m": null,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
@@ -499,7 +495,7 @@
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -510,8 +506,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -519,8 +515,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -534,12 +530,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:29:34.065Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:26:21.483Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -565,16 +561,16 @@
       "venue": "Gate Spot TRUST_USDT",
       "chain": "base",
       "observations": {
-        "priceUSDT": 0.05423,
-        "change24hPct": 7.642,
-        "rvol15m": 3.325,
-        "last15mBuysUSD": 308.9,
-        "last15mSellsUSD": 270.86,
-        "askDepth2pctUSD": 36305.37,
+        "priceUSDT": 0.05445,
+        "change24hPct": 7.609,
+        "rvol15m": 0.106,
+        "last15mBuysUSD": 0,
+        "last15mSellsUSD": 275.6,
+        "askDepth2pctUSD": 35827.54,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 3860872,
+        "historicMissingBlocks": 3858635,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -582,11 +578,11 @@
           {
             "exchange": "Gate",
             "trackedWallets": 1,
-            "deltaToken": 7927280.699681,
-            "deltaUSDAtCurrentPrice": 429896.43,
-            "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 64542655,
-            "toBlock": 64572137
+            "deltaToken": 0,
+            "deltaUSDAtCurrentPrice": 0,
+            "movement": "UNCHANGED",
+            "fromBlock": 64572137,
+            "toBlock": 64581919
           },
           {
             "exchange": "Bitget",
@@ -594,8 +590,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 64542655,
-            "toBlock": 64572137
+            "fromBlock": 64572137,
+            "toBlock": 64581919
           }
         ]
       },
@@ -607,12 +603,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:56:47.709Z",
-        "chainTipFrom": 64566090,
-        "chainTipTo": 64572094
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:27:28.735Z",
+        "chainTipFrom": 64575853,
+        "chainTipTo": 64581860
       }
     },
     {
@@ -626,7 +622,7 @@
         "exchangeWalletDeltaComparable": true,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
-        "takerTape15mComplete": true,
+        "takerTape15mComplete": false,
         "orderbookSnapshot": true,
         "priorityIndexCurrent": false,
         "liveChainTip": true,
@@ -638,16 +634,16 @@
       "venue": "Gate Spot B2_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.4009,
-        "change24hPct": 1.494,
-        "rvol15m": 1.304,
-        "last15mBuysUSD": 619.81,
-        "last15mSellsUSD": 828.13,
-        "askDepth2pctUSD": 6678.34,
+        "priceUSDT": 0.3989,
+        "change24hPct": 0.987,
+        "rvol15m": 1.366,
+        "last15mBuysUSD": null,
+        "last15mSellsUSD": null,
+        "askDepth2pctUSD": 6382.33,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -658,33 +654,34 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
             "trackedWallets": 2,
-            "deltaToken": 3243.2,
-            "deltaUSDAtCurrentPrice": 1300.2,
+            "deltaToken": 5744.934812,
+            "deltaUSDAtCurrentPrice": 2291.65,
             "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
       "limitations": [
+        "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:55:15.752Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:16:11.397Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -710,21 +707,19 @@
       "venue": "Gate Spot CYS_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.04613,
-        "change24hPct": -2.37,
-        "rvol15m": 0.464,
-        "last15mBuysUSD": 796.49,
-        "last15mSellsUSD": 1045.96,
-        "askDepth2pctUSD": 1316.05,
+        "priceUSDT": 0.04671,
+        "change24hPct": -0.426,
+        "rvol15m": 0.028,
+        "last15mBuysUSD": 9.84,
+        "last15mSellsUSD": 918.59,
+        "askDepth2pctUSD": 1037.05,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
-        "evidenceCodes": [
-          "WATCHED_ADDRESS_BALANCE_CHANGE"
-        ],
+        "evidenceCodes": [],
         "exchangeLabeledWalletChanges": [
           {
             "exchange": "Gate",
@@ -732,17 +727,17 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
             "trackedWallets": 2,
-            "deltaToken": 1940.245316,
-            "deltaUSDAtCurrentPrice": 89.5,
+            "deltaToken": 79461.877583,
+            "deltaUSDAtCurrentPrice": 3711.66,
             "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -754,12 +749,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:54:14.213Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:27:58.337Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -773,7 +768,7 @@
         "exchangeWalletDeltaComparable": true,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
-        "takerTape15mComplete": false,
+        "takerTape15mComplete": true,
         "orderbookSnapshot": true,
         "priorityIndexCurrent": false,
         "liveChainTip": true,
@@ -785,16 +780,16 @@
       "venue": "Gate Spot STBL_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.01944,
-        "change24hPct": -2.508,
-        "rvol15m": 0,
-        "last15mBuysUSD": null,
-        "last15mSellsUSD": null,
-        "askDepth2pctUSD": 1981.9,
+        "priceUSDT": 0.01947,
+        "change24hPct": -1.914,
+        "rvol15m": 0.455,
+        "last15mBuysUSD": 152.14,
+        "last15mSellsUSD": 0,
+        "askDepth2pctUSD": 2147.52,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 1,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
@@ -807,8 +802,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -816,25 +811,24 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
       "limitations": [
-        "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:17:00.061Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:27:41.469Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -860,16 +854,16 @@
       "venue": "Bitget Spot BSBUSDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.0709,
-        "change24hPct": -0.407,
-        "rvol15m": 0.686,
-        "last15mBuysUSD": 543.76,
-        "last15mSellsUSD": 344.2,
-        "askDepth2pctUSD": 10829.15,
+        "priceUSDT": 0.07084,
+        "change24hPct": -0.506,
+        "rvol15m": 1.361,
+        "last15mBuysUSD": 17.01,
+        "last15mSellsUSD": 842.44,
+        "askDepth2pctUSD": 11083.51,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -880,8 +874,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -889,8 +883,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -902,12 +896,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:57:21.391Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:28:21.474Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -933,16 +927,16 @@
       "venue": "Gate Spot AIO_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.02929,
-        "change24hPct": 3.681,
-        "rvol15m": 0,
+        "priceUSDT": 0.02914,
+        "change24hPct": 2.425,
+        "rvol15m": 13.967,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
-        "askDepth2pctUSD": 339.32,
+        "askDepth2pctUSD": 87.14,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -953,8 +947,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -962,8 +956,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -975,18 +969,18 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
-        "mostRecentTapeUtc": "2026-12-01T05:17:38.231Z",
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
+        "mostRecentTapeUtc": "2026-12-01T06:15:05.561Z",
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
       "symbol": "STAR",
       "decision": "NO_VERIFIED_EARLY_SIGNAL",
-      "preparationStage": "P0_NO_PREPARATION_EVIDENCE",
+      "preparationStage": "SPOT_ONLY_NOT_PREPARATION",
       "signalResearchOnly": true,
       "coverage": {
         "ohlcv": true,
@@ -1006,19 +1000,21 @@
       "venue": "GeckoTerminal pool 0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.0304288954659542,
-        "change24hPct": 4.352,
-        "rvol15m": 2.643,
+        "priceUSDT": 0.0303700846750514,
+        "change24hPct": 3.71,
+        "rvol15m": 3.056,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
         "askDepth2pctUSD": null,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
-        "evidenceCodes": [],
+        "evidenceCodes": [
+          "SPOT_FIRST_IGNITION_CANDIDATE"
+        ],
         "exchangeLabeledWalletChanges": [
           {
             "exchange": "Gate",
@@ -1026,8 +1022,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -1035,8 +1031,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -1049,12 +1045,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
         "mostRecentTapeUtc": null,
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     },
     {
@@ -1080,16 +1076,16 @@
       "venue": "GeckoTerminal pool 0x302642976506d247c7017b85ddc89e3956f96ba1",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.019753018117971897,
-        "change24hPct": -2.365,
-        "rvol15m": 3.865,
+        "priceUSDT": 0.019503627105265396,
+        "change24hPct": -2.395,
+        "rvol15m": 13.647,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
         "askDepth2pctUSD": null,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 2233720,
+        "historicMissingBlocks": 2234355,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
@@ -1100,8 +1096,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           },
           {
             "exchange": "Bitget",
@@ -1109,8 +1105,8 @@
             "deltaToken": 0,
             "deltaUSDAtCurrentPrice": 0,
             "movement": "UNCHANGED",
-            "fromBlock": 136741331,
-            "toBlock": 136754430
+            "fromBlock": 136754430,
+            "toBlock": 136758776
           }
         ]
       },
@@ -1123,12 +1119,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2026-12-01T05:57:23.238Z",
-        "prepAsOfUtc": "2026-12-01T06:00:05.131Z",
-        "healthAsOfUtc": "2026-12-01T06:00:05.265Z",
+        "spotAsOfUtc": "2026-12-01T06:29:07.351Z",
+        "prepAsOfUtc": "2026-12-01T06:32:42.121Z",
+        "healthAsOfUtc": "2026-12-01T06:32:42.264Z",
         "mostRecentTapeUtc": null,
-        "chainTipFrom": 136751101,
-        "chainTipTo": 136754263
+        "chainTipFrom": 136755336,
+        "chainTipTo": 136758552
       }
     }
   ]
