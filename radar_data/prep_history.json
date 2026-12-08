@@ -16381,6 +16381,14 @@
           "returnPct": 13.516,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after72h": {
+          "candleCloseUtc": "2026-12-08T15:15:00.000Z",
+          "observedAtUtc": "2026-12-08T17:13:00.430Z",
+          "price": 0.06588,
+          "returnPct": 80.246,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -16432,6 +16440,14 @@
           "observedAtUtc": "2026-12-06T17:13:30.108Z",
           "price": 0.01445,
           "returnPct": 7.916,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        },
+        "after72h": {
+          "candleCloseUtc": "2026-12-08T15:15:00.000Z",
+          "observedAtUtc": "2026-12-08T17:13:00.430Z",
+          "price": 0.01505,
+          "returnPct": 12.397,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
         }
@@ -17286,6 +17302,14 @@
           "returnPct": 4.628,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after24h": {
+          "candleCloseUtc": "2026-12-08T14:30:00.000Z",
+          "observedAtUtc": "2026-12-08T17:13:00.430Z",
+          "price": 0.06609,
+          "returnPct": 55.25,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -17329,6 +17353,14 @@
           "observedAtUtc": "2026-12-07T20:40:09.604Z",
           "price": 0.01441,
           "returnPct": 2.416,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        },
+        "after24h": {
+          "candleCloseUtc": "2026-12-08T14:30:00.000Z",
+          "observedAtUtc": "2026-12-08T17:13:00.430Z",
+          "price": 0.01512,
+          "returnPct": 7.463,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
         }
@@ -17500,31 +17532,53 @@
         "UNSCANNED_MIDDLE_BLOCK_GAP"
       ],
       "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {
+        "after1h": {
+          "candleCloseUtc": "2026-12-08T14:45:00.000Z",
+          "observedAtUtc": "2026-12-08T17:13:00.430Z",
+          "price": 0.01508,
+          "returnPct": 1.14,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        }
+      },
+      "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "B2_1796750253927_P1_ONCHAIN_PREPARATION_WATCH",
+      "symbol": "B2",
+      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "firstSeenUtc": "2026-12-08T17:17:33.927Z",
+      "venue": "Gate Spot B2_USDT",
+      "priceAtFirstSeen": 0.3962,
+      "reasons": [
+        "DEX_POOL_INVENTORY_DECLINE",
+        "WATCHED_ADDRESS_BALANCE_CHANGE",
+        "SPOT_FIRST_IGNITION_CANDIDATE"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 138181696,
+        "to": 138184956,
+        "head": 138184961,
+        "gap": {
+          "from": 134739981,
+          "to": 138181695
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP",
+        "LP_ROUND_TRIP_ZERO_NET",
+        "WALLET_BALANCE_NOT_TRACED_TO_DIRECT_TX_IN_RECENT_WINDOW",
+        "POOL_MOVEMENT_ONLY_NOT_INDEPENDENT_ACCUMULATION"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
       "followup": {},
       "ruleVersion": "preparation-v1-unvalidated"
     }
   ],
   "observations": [
-    {
-      "atUtc": "2026-11-24T15:36:52.958Z",
-      "stages": {
-        "ON": "SPOT_ONLY_NOT_PREPARATION",
-        "DOS": "P0_NO_PREPARATION_EVIDENCE",
-        "HANA": "P0_NO_PREPARATION_EVIDENCE",
-        "COLLECT": "P0_NO_PREPARATION_EVIDENCE",
-        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
-        "APR": "P0_NO_PREPARATION_EVIDENCE",
-        "IN": "P0_NO_PREPARATION_EVIDENCE",
-        "TRUST": "P1_ONCHAIN_PREPARATION_WATCH",
-        "B2": "P0_NO_PREPARATION_EVIDENCE",
-        "CYS": "SPOT_ONLY_NOT_PREPARATION",
-        "STBL": "P0_NO_PREPARATION_EVIDENCE",
-        "BSB": "P0_NO_PREPARATION_EVIDENCE",
-        "AIO": "P0_NO_PREPARATION_EVIDENCE",
-        "STAR": "P0_NO_PREPARATION_EVIDENCE",
-        "LYN": "P1_ONCHAIN_PREPARATION_WATCH"
-      }
-    },
     {
       "atUtc": "2026-11-24T17:42:31.333Z",
       "stages": {
@@ -19959,6 +20013,26 @@
         "B2": "SPOT_ONLY_NOT_PREPARATION",
         "CYS": "P0_NO_PREPARATION_EVIDENCE",
         "STBL": "P2_MULTISOURCE_PREPARATION_REVIEW",
+        "BSB": "P0_NO_PREPARATION_EVIDENCE",
+        "AIO": "P0_NO_PREPARATION_EVIDENCE",
+        "STAR": "LATE_ACTIVITY_NOT_EARLY",
+        "LYN": "P0_NO_PREPARATION_EVIDENCE"
+      }
+    },
+    {
+      "atUtc": "2026-12-08T17:17:33.927Z",
+      "stages": {
+        "ON": "P0_NO_PREPARATION_EVIDENCE",
+        "DOS": "P0_NO_PREPARATION_EVIDENCE",
+        "HANA": "P0_NO_PREPARATION_EVIDENCE",
+        "COLLECT": "P0_NO_PREPARATION_EVIDENCE",
+        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
+        "APR": "P0_NO_PREPARATION_EVIDENCE",
+        "IN": "P0_NO_PREPARATION_EVIDENCE",
+        "TRUST": "LATE_ACTIVITY_NOT_EARLY",
+        "B2": "P1_ONCHAIN_PREPARATION_WATCH",
+        "CYS": "P0_NO_PREPARATION_EVIDENCE",
+        "STBL": "P1_ONCHAIN_PREPARATION_WATCH",
         "BSB": "P0_NO_PREPARATION_EVIDENCE",
         "AIO": "P0_NO_PREPARATION_EVIDENCE",
         "STAR": "LATE_ACTIVITY_NOT_EARLY",
