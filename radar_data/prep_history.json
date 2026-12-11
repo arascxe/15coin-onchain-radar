@@ -17740,6 +17740,14 @@
           "returnPct": 3.219,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after72h": {
+          "candleCloseUtc": "2026-12-11T13:45:00.000Z",
+          "observedAtUtc": "2026-12-11T16:34:07.259Z",
+          "price": 0.01722,
+          "returnPct": 15.493,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -18935,6 +18943,14 @@
           "returnPct": 1.262,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after6h": {
+          "candleCloseUtc": "2026-12-11T14:30:00.000Z",
+          "observedAtUtc": "2026-12-11T16:34:07.259Z",
+          "price": 0.05373,
+          "returnPct": -4.531,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -18973,6 +18989,14 @@
           "returnPct": 1.762,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after6h": {
+          "candleCloseUtc": "2026-12-11T14:30:00.000Z",
+          "observedAtUtc": "2026-12-11T16:34:07.259Z",
+          "price": 0.016658,
+          "returnPct": -1.49,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -19009,6 +19033,14 @@
           "observedAtUtc": "2026-12-11T10:33:56.395Z",
           "price": 0.0167,
           "returnPct": -0.239,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        },
+        "after6h": {
+          "candleCloseUtc": "2026-12-11T14:30:00.000Z",
+          "observedAtUtc": "2026-12-11T16:34:07.259Z",
+          "price": 0.01749,
+          "returnPct": 4.48,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
         }
@@ -19191,7 +19223,16 @@
         "DEX_ROUTER_SOURCE_IS_NOT_CEX_WITHDRAWAL"
       ],
       "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
-      "followup": {},
+      "followup": {
+        "after1h": {
+          "candleCloseUtc": "2026-12-11T12:45:00.000Z",
+          "observedAtUtc": "2026-12-11T16:34:07.259Z",
+          "price": 0.029158,
+          "returnPct": -0.325,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        }
+      },
       "ruleVersion": "preparation-v1-unvalidated"
     },
     {
@@ -19224,51 +19265,136 @@
         "WALLET_BALANCE_NOT_TRACED_TO_DIRECT_TX_IN_RECENT_WINDOW"
       ],
       "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {
+        "after1h": {
+          "candleCloseUtc": "2026-12-11T12:45:00.000Z",
+          "observedAtUtc": "2026-12-11T16:34:07.259Z",
+          "price": 0.03731,
+          "returnPct": -1.427,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        }
+      },
+      "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "IN_1797007095012_P2_MULTISOURCE_PREPARATION_REVIEW",
+      "symbol": "IN",
+      "stage": "P2_MULTISOURCE_PREPARATION_REVIEW",
+      "firstSeenUtc": "2026-12-11T16:38:15.012Z",
+      "venue": "Gate Spot IN_USDT",
+      "priceAtFirstSeen": 0.016821,
+      "reasons": [
+        "DEX_POOL_INVENTORY_DECLINE",
+        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 138752083,
+        "to": 138755333,
+        "head": 138755338,
+        "gap": {
+          "from": 134837181,
+          "to": 138752082
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {},
+      "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "TRUST_1797007095012_P1_ONCHAIN_PREPARATION_WATCH",
+      "symbol": "TRUST",
+      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "firstSeenUtc": "2026-12-11T16:38:15.012Z",
+      "venue": "Gate Spot TRUST_USDT",
+      "priceAtFirstSeen": 0.07916,
+      "reasons": [
+        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX",
+        "SPOT_FIRST_IGNITION_CANDIDATE"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 69077495,
+        "to": 69083512,
+        "head": 69083517,
+        "gap": {
+          "from": 61767218,
+          "to": 69077494
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {},
+      "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "B2_1797007095012_P1_ONCHAIN_PREPARATION_WATCH",
+      "symbol": "B2",
+      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "firstSeenUtc": "2026-12-11T16:38:15.012Z",
+      "venue": "Gate Spot B2_USDT",
+      "priceAtFirstSeen": 0.3946,
+      "reasons": [
+        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 138752083,
+        "to": 138755333,
+        "head": 138755338,
+        "gap": {
+          "from": 134837181,
+          "to": 138752082
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {},
+      "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "BSB_1797007095012_P1_ONCHAIN_PREPARATION_WATCH",
+      "symbol": "BSB",
+      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "firstSeenUtc": "2026-12-11T16:38:15.012Z",
+      "venue": "Bitget Spot BSBUSDT",
+      "priceAtFirstSeen": 0.06461,
+      "reasons": [
+        "WATCHED_ADDRESS_BALANCE_CHANGE",
+        "NET_LP_POSITION_REMOVAL"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 138752083,
+        "to": 138755333,
+        "head": 138755338,
+        "gap": {
+          "from": 134837181,
+          "to": 138752082
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP",
+        "WALLET_BALANCE_NOT_TRACED_TO_DIRECT_TX_IN_RECENT_WINDOW"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
       "followup": {},
       "ruleVersion": "preparation-v1-unvalidated"
     }
   ],
   "observations": [
-    {
-      "atUtc": "2026-11-27T14:19:44.535Z",
-      "stages": {
-        "ON": "P0_NO_PREPARATION_EVIDENCE",
-        "DOS": "P0_NO_PREPARATION_EVIDENCE",
-        "HANA": "P0_NO_PREPARATION_EVIDENCE",
-        "COLLECT": "P0_NO_PREPARATION_EVIDENCE",
-        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
-        "APR": "P0_NO_PREPARATION_EVIDENCE",
-        "IN": "P0_NO_PREPARATION_EVIDENCE",
-        "TRUST": "P0_NO_PREPARATION_EVIDENCE",
-        "B2": "P1_ONCHAIN_PREPARATION_WATCH",
-        "CYS": "P0_NO_PREPARATION_EVIDENCE",
-        "STBL": "P0_NO_PREPARATION_EVIDENCE",
-        "BSB": "P0_NO_PREPARATION_EVIDENCE",
-        "AIO": "P0_NO_PREPARATION_EVIDENCE",
-        "STAR": "P0_NO_PREPARATION_EVIDENCE",
-        "LYN": "P0_NO_PREPARATION_EVIDENCE"
-      }
-    },
-    {
-      "atUtc": "2026-11-27T16:08:49.843Z",
-      "stages": {
-        "ON": "SPOT_ONLY_NOT_PREPARATION",
-        "DOS": "P0_NO_PREPARATION_EVIDENCE",
-        "HANA": "P0_NO_PREPARATION_EVIDENCE",
-        "COLLECT": "P0_NO_PREPARATION_EVIDENCE",
-        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
-        "APR": "P0_NO_PREPARATION_EVIDENCE",
-        "IN": "P0_NO_PREPARATION_EVIDENCE",
-        "TRUST": "P0_NO_PREPARATION_EVIDENCE",
-        "B2": "P2_MULTISOURCE_PREPARATION_REVIEW",
-        "CYS": "P0_NO_PREPARATION_EVIDENCE",
-        "STBL": "P0_NO_PREPARATION_EVIDENCE",
-        "BSB": "P0_NO_PREPARATION_EVIDENCE",
-        "AIO": "P0_NO_PREPARATION_EVIDENCE",
-        "STAR": "SPOT_ONLY_NOT_PREPARATION",
-        "LYN": "P0_NO_PREPARATION_EVIDENCE"
-      }
-    },
     {
       "atUtc": "2026-11-27T17:59:27.451Z",
       "stages": {
@@ -21687,6 +21813,26 @@
         "AIO": "P0_NO_PREPARATION_EVIDENCE",
         "STAR": "P1_ONCHAIN_PREPARATION_WATCH",
         "LYN": "P1_ONCHAIN_PREPARATION_WATCH"
+      }
+    },
+    {
+      "atUtc": "2026-12-11T16:38:15.012Z",
+      "stages": {
+        "ON": "P0_NO_PREPARATION_EVIDENCE",
+        "DOS": "P0_NO_PREPARATION_EVIDENCE",
+        "HANA": "P0_NO_PREPARATION_EVIDENCE",
+        "COLLECT": "P0_NO_PREPARATION_EVIDENCE",
+        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
+        "APR": "P0_NO_PREPARATION_EVIDENCE",
+        "IN": "P2_MULTISOURCE_PREPARATION_REVIEW",
+        "TRUST": "P1_ONCHAIN_PREPARATION_WATCH",
+        "B2": "P1_ONCHAIN_PREPARATION_WATCH",
+        "CYS": "P0_NO_PREPARATION_EVIDENCE",
+        "STBL": "P1_ONCHAIN_PREPARATION_WATCH",
+        "BSB": "P1_ONCHAIN_PREPARATION_WATCH",
+        "AIO": "P0_NO_PREPARATION_EVIDENCE",
+        "STAR": "P1_ONCHAIN_PREPARATION_WATCH",
+        "LYN": "P0_NO_PREPARATION_EVIDENCE"
       }
     }
   ]
