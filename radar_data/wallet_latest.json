@@ -1,11 +1,11 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-20T17:37:23.754Z",
+  "asOfUtc": "2026-12-20T17:46:09.432Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 140490165,
+  "snapshotBlock": 140491333,
   "snapshotBlocks": {
-    "bsc": 140490165,
-    "base": 72989338
+    "bsc": 140491333,
+    "base": 72991966
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
@@ -44,7 +44,7 @@
           "raw": "79170000000000000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-20T17:37:23.754Z",
+      "firstDetectedUtc": "2026-12-20T17:46:09.432Z",
       "blockWindow": {
         "from": 140390796,
         "to": 140393945
@@ -84,23 +84,47 @@
           "raw": "9998969702799323822257"
         }
       ],
-      "firstDetectedUtc": "2026-12-20T17:37:23.754Z",
+      "firstDetectedUtc": "2026-12-20T17:46:09.432Z",
       "blockWindow": {
         "from": 140190853,
         "to": 140194052
       },
       "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
+    },
+    {
+      "symbol": "APR",
+      "chain": "bsc",
+      "address": "0xd5fb1c143831d45c7bd85b3e82bf016d9e8374bc",
+      "ownerVerified": false,
+      "receiptNetUSDApprox": 78412.5,
+      "balanceSnapshotUSDApprox": 96645,
+      "txProof": [
+        {
+          "tx": "0x3c7eeaf15d9eeb5506829c2265796e3a9d50c49b41be5259fd7c8b1f05095548",
+          "block": 140120050,
+          "logIndex": 213,
+          "from": "0xd9d7236a4e76ec8c51c657fc1a97977a45f7088c",
+          "to": "0xd5fb1c143831d45c7bd85b3e82bf016d9e8374bc",
+          "raw": "4250000000000000000000000"
+        }
+      ],
+      "firstDetectedUtc": "2026-12-20T17:46:09.432Z",
+      "blockWindow": {
+        "from": 140118908,
+        "to": 140122115
+      },
+      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
     }
   ],
   "counts": {
-    "newRecipients": 38,
-    "oneShotLargeEoaReceipts": 2,
-    "trackedEOAs": 121,
-    "contractCandidatesSkipped": 29,
+    "newRecipients": 41,
+    "oneShotLargeEoaReceipts": 3,
+    "trackedEOAs": 117,
+    "contractCandidatesSkipped": 33,
     "codeReads": 116,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
-    "excludedKnownCustodyCandidates": 2
+    "excludedKnownCustodyCandidates": 3
   },
   "excludedRecipientRoles": [
     {
@@ -111,6 +135,12 @@
     },
     {
       "symbol": "CYS",
+      "chain": "bsc",
+      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "BSB",
       "chain": "bsc",
       "address": "0x238a358808379702088667322f80ac48bad5e6c4",
       "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
