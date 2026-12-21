@@ -1,23 +1,47 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-21T19:36:50.721Z",
+  "asOfUtc": "2026-12-21T22:38:24.158Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 140698004,
+  "snapshotBlock": 140722196,
   "snapshotBlocks": {
-    "bsc": 140698004,
-    "base": 73457172
+    "bsc": 140722196,
+    "base": 73511640
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
   "candidates": [],
   "recentLargeEoaReceipts": [
     {
+      "symbol": "LIGHT",
+      "chain": "bsc",
+      "address": "0x459d2c1839dd782345c1fbe868d60d541cabbbfa",
+      "ownerVerified": false,
+      "receiptNetUSDApprox": 19077.09,
+      "balanceSnapshotUSDApprox": 19077.09,
+      "txProof": [
+        {
+          "tx": "0x15f09d9f9b0433195af195c9a4972cb7bcc52676354e7815d51f434bf69060cf",
+          "block": 140720106,
+          "logIndex": 120,
+          "from": "0xd16329af43b7aa29365f408872fec0ed83ec0f67",
+          "to": "0x459d2c1839dd782345c1fbe868d60d541cabbbfa",
+          "raw": "73000000000"
+        }
+      ],
+      "firstDetectedUtc": "2026-12-21T22:38:24.158Z",
+      "blockWindow": {
+        "from": 140718710,
+        "to": 140721975
+      },
+      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
+    },
+    {
       "symbol": "CYS",
       "chain": "bsc",
       "address": "0xa509c4a077558468e809de0bd7f8a090bcf58d47",
       "ownerVerified": false,
       "receiptNetUSDApprox": 15726.59,
-      "balanceSnapshotUSDApprox": 2941725.95,
+      "balanceSnapshotUSDApprox": 2812734.31,
       "txProof": [
         {
           "tx": "0x4ee0cdb3d1114e09733a60b94ee08304c3f88df7441639f017a861f7ae7b8912",
@@ -44,7 +68,7 @@
           "raw": "79170000000000000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-21T19:36:50.721Z",
+      "firstDetectedUtc": "2026-12-21T22:38:24.158Z",
       "blockWindow": {
         "from": 140390796,
         "to": 140393945
@@ -57,7 +81,7 @@
       "address": "0xfaadf6418ed39f7ebe020d071113384bc9535c83",
       "ownerVerified": false,
       "receiptNetUSDApprox": 12237.12,
-      "balanceSnapshotUSDApprox": 10407.68,
+      "balanceSnapshotUSDApprox": 10415.31,
       "txProof": [
         {
           "tx": "0x577c303d3aa523178c49ef1741d9015f3c806d4852f86288ac1c657e0d0320d1",
@@ -84,7 +108,7 @@
           "raw": "9998969702799323822257"
         }
       ],
-      "firstDetectedUtc": "2026-12-21T19:36:50.721Z",
+      "firstDetectedUtc": "2026-12-21T22:38:24.158Z",
       "blockWindow": {
         "from": 140190853,
         "to": 140194052
@@ -97,7 +121,7 @@
       "address": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
       "ownerVerified": false,
       "receiptNetUSDApprox": 26532.41,
-      "balanceSnapshotUSDApprox": 93918.73,
+      "balanceSnapshotUSDApprox": 94841.67,
       "txProof": [
         {
           "tx": "0x42328f6aad5b0121d00b22059e2d1fd3fb82b7d00ac9064b06950548150a66fc",
@@ -124,7 +148,7 @@
           "raw": "7872820754000000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-21T19:36:50.721Z",
+      "firstDetectedUtc": "2026-12-21T22:38:24.158Z",
       "blockWindow": {
         "from": 73369211,
         "to": 73375220
@@ -133,21 +157,21 @@
     }
   ],
   "counts": {
-    "newRecipients": 35,
-    "oneShotLargeEoaReceipts": 3,
-    "trackedEOAs": 118,
-    "contractCandidatesSkipped": 31,
-    "codeReads": 117,
+    "newRecipients": 40,
+    "oneShotLargeEoaReceipts": 4,
+    "trackedEOAs": 117,
+    "contractCandidatesSkipped": 33,
+    "codeReads": 116,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
-    "excludedKnownCustodyCandidates": 3
+    "excludedKnownCustodyCandidates": 4
   },
   "excludedRecipientRoles": [
     {
       "symbol": "LIGHT",
       "chain": "bsc",
-      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
-      "reason": "KNOWN_LABELED_CEX_ADDRESS"
+      "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
+      "reason": "EXCHANGE_LINKED_CUSTODY_OWNERSHIP_UNVERIFIED"
     },
     {
       "symbol": "CYS",
@@ -160,6 +184,12 @@
       "chain": "bsc",
       "address": "0x238a358808379702088667322f80ac48bad5e6c4",
       "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "TRUST",
+      "chain": "base",
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "reason": "BSC_EXCHANGE_TAG_CANNOT_BE_REUSED_ON_BASE_OWNERSHIP_UNVERIFIED"
     }
   ],
   "caveats": [
