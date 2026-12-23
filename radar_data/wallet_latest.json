@@ -1,11 +1,11 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-22T23:36:36.441Z",
+  "asOfUtc": "2026-12-23T00:37:48.346Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 140921888,
+  "snapshotBlock": 140930045,
   "snapshotBlocks": {
-    "bsc": 140921888,
-    "base": 73961101
+    "bsc": 140930045,
+    "base": 73979460
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
@@ -16,10 +16,10 @@
       "eoaUnverified": true,
       "firstSeenUtc": "2026-12-16T17:35:41.705Z",
       "chain": "bsc",
-      "observations": 75,
-      "consecutive": 3,
-      "netRetainedIncreaseUSD": 10669.1,
-      "lastSnapshotBlock": 140921888,
+      "observations": 76,
+      "consecutive": 4,
+      "netRetainedIncreaseUSD": 10530.46,
+      "lastSnapshotBlock": 140930045,
       "firstProof": {
         "chain": "bsc",
         "windowFrom": 139719049,
@@ -62,10 +62,10 @@
       "eoaUnverified": true,
       "firstSeenUtc": "2026-12-22T04:36:45.358Z",
       "chain": "bsc",
-      "observations": 10,
-      "consecutive": 3,
-      "netRetainedIncreaseUSD": 23518.72,
-      "lastSnapshotBlock": 140921888,
+      "observations": 11,
+      "consecutive": 4,
+      "netRetainedIncreaseUSD": 23172,
+      "lastSnapshotBlock": 140930045,
       "firstProof": {
         "chain": "bsc",
         "windowFrom": 140766623,
@@ -92,10 +92,10 @@
       "eoaUnverified": true,
       "firstSeenUtc": "2026-12-21T09:37:09.316Z",
       "chain": "bsc",
-      "observations": 16,
-      "consecutive": 3,
-      "netRetainedIncreaseUSD": 18605.27,
-      "lastSnapshotBlock": 140921888,
+      "observations": 17,
+      "consecutive": 4,
+      "netRetainedIncreaseUSD": 18448.55,
+      "lastSnapshotBlock": 140930045,
       "firstProof": {
         "chain": "bsc",
         "windowFrom": 140614694,
@@ -133,13 +133,38 @@
       "caveat": "Observed growing EOA balance over >=30min in >=3 snapshots with up to 90m gaps; origin/owner unknown; NOT exchange net withdrawal."
     }
   ],
-  "recentLargeEoaReceipts": [],
+  "recentLargeEoaReceipts": [
+    {
+      "symbol": "CYS",
+      "chain": "bsc",
+      "address": "0xb1f04444ca1af93799f28edb549b209817ca3377",
+      "ownerVerified": false,
+      "receiptNetUSDApprox": 49801.29,
+      "balanceSnapshotUSDApprox": 40458.95,
+      "txProof": [
+        {
+          "tx": "0x76cdd095c7f06c8646c705e140befd1bc6bc9ab1f2df57d401cb8cf82612247b",
+          "block": 140759477,
+          "logIndex": 69,
+          "from": "0xa509c4a077558468e809de0bd7f8a090bcf58d47",
+          "to": "0xb1f04444ca1af93799f28edb549b209817ca3377",
+          "raw": "1300000000000000000000000"
+        }
+      ],
+      "firstDetectedUtc": "2026-12-23T00:37:48.346Z",
+      "blockWindow": {
+        "from": 140758126,
+        "to": 140761402
+      },
+      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
+    }
+  ],
   "counts": {
-    "newRecipients": 37,
-    "oneShotLargeEoaReceipts": 0,
-    "trackedEOAs": 115,
-    "contractCandidatesSkipped": 35,
-    "codeReads": 108,
+    "newRecipients": 26,
+    "oneShotLargeEoaReceipts": 1,
+    "trackedEOAs": 126,
+    "contractCandidatesSkipped": 24,
+    "codeReads": 120,
     "failedRPC": 0,
     "qualifiedPersistence": 3,
     "excludedKnownCustodyCandidates": 3
