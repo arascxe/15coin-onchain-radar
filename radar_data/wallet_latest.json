@@ -1,27 +1,74 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-23T02:36:38.291Z",
+  "asOfUtc": "2026-12-23T02:57:16.710Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 140945885,
+  "snapshotBlock": 140948637,
   "snapshotBlocks": {
-    "bsc": 140945885,
-    "base": 74015110
+    "bsc": 140948637,
+    "base": 74021301
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
   "candidates": [],
-  "recentLargeEoaReceipts": [],
+  "recentLargeEoaReceipts": [
+    {
+      "symbol": "TRUST",
+      "chain": "base",
+      "address": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
+      "ownerVerified": false,
+      "receiptNetUSDApprox": 26532.41,
+      "balanceSnapshotUSDApprox": 97251.96,
+      "txProof": [
+        {
+          "tx": "0x42328f6aad5b0121d00b22059e2d1fd3fb82b7d00ac9064b06950548150a66fc",
+          "block": 73372671,
+          "logIndex": 31,
+          "from": "0x15f46551f5d736c9b8861c1d1358e29183f7a6c7",
+          "to": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
+          "raw": "158792964803000000000000"
+        },
+        {
+          "tx": "0x966f0c14ea9280e4869694e5cec8fc0eeefa69aeed76db8c75e5810415c5f559",
+          "block": 73372675,
+          "logIndex": 3,
+          "from": "0x5e04fda2590d5a46843a826d730b13c26c5bab50",
+          "to": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
+          "raw": "47372840934000000000000"
+        },
+        {
+          "tx": "0xedcd4a206c3ae2efb3fcb117cb963b2b6051e9300ae4c1e554c36a258784c39f",
+          "block": 73372677,
+          "logIndex": 43,
+          "from": "0x7ecad83c191d09ee764cc6d7e1580a102445f6d0",
+          "to": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
+          "raw": "7872820754000000000000"
+        }
+      ],
+      "firstDetectedUtc": "2026-12-23T02:57:16.710Z",
+      "blockWindow": {
+        "from": 73369211,
+        "to": 73375220
+      },
+      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
+    }
+  ],
   "counts": {
-    "newRecipients": 37,
-    "oneShotLargeEoaReceipts": 0,
-    "trackedEOAs": 121,
-    "contractCandidatesSkipped": 29,
-    "codeReads": 119,
+    "newRecipients": 46,
+    "oneShotLargeEoaReceipts": 1,
+    "trackedEOAs": 111,
+    "contractCandidatesSkipped": 39,
+    "codeReads": 109,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
-    "excludedKnownCustodyCandidates": 1
+    "excludedKnownCustodyCandidates": 2
   },
   "excludedRecipientRoles": [
+    {
+      "symbol": "LIGHT",
+      "chain": "bsc",
+      "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
+      "reason": "EXCHANGE_LINKED_CUSTODY_OWNERSHIP_UNVERIFIED"
+    },
     {
       "symbol": "CYS",
       "chain": "bsc",
