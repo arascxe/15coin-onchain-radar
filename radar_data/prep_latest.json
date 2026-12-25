@@ -1,6 +1,6 @@
 {
   "schema": "15coin-preparation-evidence-v1",
-  "asOfUtc": "2026-12-25T15:42:43.989Z",
+  "asOfUtc": "2026-12-25T16:38:36.247Z",
   "status": "DATA_FRESH",
   "objective": "Observational early preparation hypothesis screening on exactly 15 preselected symbols. Not a validated predictive or profitable signal.",
   "caveats": [
@@ -12,7 +12,7 @@
   "counts": {
     "coins": 15,
     "currentData": 15,
-    "p1": 5,
+    "p1": 3,
     "p2": 0,
     "p3": 0,
     "late": 0
@@ -20,16 +20,15 @@
   "coins": [
     {
       "symbol": "ON",
-      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "stage": "P0_NO_PREPARATION_EVIDENCE",
       "isFresh": true,
       "eligibleForEarlyResearch": true,
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
-      "earlyCandidate": true,
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
+      "earlyCandidate": false,
       "signalReasons": [
-        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX",
         "WATCHED_ADDRESS_BALANCE_CHANGE"
       ],
       "negativeControls": [
@@ -39,70 +38,38 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0x4620f5c127a6055fbebb1f71327d60ff079c9060",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "-8149517390180273027352",
-          "deltaPct": -0.199,
-          "deltaUSD": -595.97,
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "-29930516058315041831389",
+          "deltaPct": -0.732,
+          "deltaUSD": -2205.58,
           "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
-        "immediateReceiptTransferAttribution": [
-          {
-            "address": "0xe340ce3fd5d0bc659c5737138baae91baa39828e",
-            "receiptUSD": 42955.67,
-            "sourceClassifications": [
-              {
-                "hash": "0x1324f6725139c18dba8b9def2de7fb4fc85af967fea8c6ba48ee4ca5552f43b7",
-                "from": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-                "to": "0xe340ce3fd5d0bc659c5737138baae91baa39828e",
-                "category": "UNKNOWN_ORIGIN_AND_OWNER"
-              }
-            ],
-            "privateOwnerVerified": false
-          }
-        ],
-        "immediateEoaNetReceipts": [
-          {
-            "address": "0xe340ce3fd5d0bc659c5737138baae91baa39828e",
-            "receiptNetUSDApprox": 42955.67,
-            "balanceSnapshotUSDApprox": 42955.67,
-            "txProof": [
-              {
-                "tx": "0x1324f6725139c18dba8b9def2de7fb4fc85af967fea8c6ba48ee4ca5552f43b7",
-                "block": 141432830,
-                "logIndex": 72,
-                "from": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-                "to": "0xe340ce3fd5d0bc659c5737138baae91baa39828e",
-                "raw": "587387810000000000000000"
-              }
-            ],
-            "firstDetectedUtc": "2026-12-25T15:42:35.408Z",
-            "caution": "One-shot EOA net receipt; identity unknown and balance may predate receipt. P1 observational watch only unless independent evidence exists."
-          }
-        ],
+        "immediateReceiptTransferAttribution": [],
+        "immediateEoaNetReceipts": [],
         "nonIndependentOrCustodyRiskCandidates": [],
         "dynamicEoaAccumulation": [],
         "watchedBalanceChanges": [
           {
-            "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-            "label": "Binance proxy candidate",
+            "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+            "label": "Gate hot wallet candidate",
             "verifiedOwner": false,
-            "balanceDeltaUSD": -61592.20029340206,
-            "rawDelta": "-842228911437194792874395",
-            "fromBlock": 141373444,
-            "toBlock": 141434134
+            "balanceDeltaUSD": 43284.607718900006,
+            "rawDelta": "587387810000000000000000",
+            "fromBlock": 141434134,
+            "toBlock": 141441290
           }
         ],
         "lp": {
@@ -114,24 +81,24 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "158127359902135771482077",
-          "rawOut": "138284322860287548571563",
-          "rawNetOut": "-19843037041848222910514",
-          "inCount": 151,
-          "outCount": 175,
+          "rawIn": "141452822334387587702283",
+          "rawOut": "152001380301061675661693",
+          "rawNetOut": "10548557966674087959410",
+          "inCount": 138,
+          "outCount": 153,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": -1451.12
+          "netOutUSD": 777.32
         },
         "spot": {
           "venue": "Gate Spot ON_USDT",
-          "priceUSDT": 0.07313,
-          "price24hPct": 4.442,
-          "price6hPct": 0.786,
-          "price1hPct": -0.988,
-          "rvol15m": 1.665,
-          "volume15mUSD": 945.47,
-          "takerBuysUSD": 1385.21,
-          "takerSellsUSD": 438.42,
+          "priceUSDT": 0.07369,
+          "price24hPct": 6.075,
+          "price6hPct": 1.39,
+          "price1hPct": 0.766,
+          "rvol15m": 7.813,
+          "volume15mUSD": 4435.75,
+          "takerBuysUSD": 3806.01,
+          "takerSellsUSD": 1751.55,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "VOLUME_ONLY_NOT_EDGE",
@@ -147,7 +114,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -156,23 +123,23 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0xcbeaad783ffd2cea125e9d9b2ec21e639d20fa59",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "46831452964994794348866",
-          "deltaPct": 0.666,
-          "deltaUSD": 2608.98,
-          "interpretation": "Pool token balance INCREASED; swaps, LP and transfers unresolved"
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "-36342901330522676239498",
+          "deltaPct": -0.513,
+          "deltaUSD": -2040.65,
+          "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
         "immediateReceiptTransferAttribution": [],
@@ -189,25 +156,25 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "93894704412772942524507",
-          "rawOut": "110196614386786371524648",
-          "rawNetOut": "16301909974013429000141",
-          "inCount": 62,
-          "outCount": 75,
+          "rawIn": "62460637176709937418622",
+          "rawOut": "78454371131439332675796",
+          "rawNetOut": "15993733954729395257174",
+          "inCount": 45,
+          "outCount": 47,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 908.18
+          "netOutUSD": 898.05
         },
         "spot": {
           "venue": "Gate Spot DOS_USDT",
-          "priceUSDT": 0.05571,
-          "price24hPct": -1.188,
-          "price6hPct": -1.833,
-          "price1hPct": -1.884,
-          "rvol15m": 0.932,
-          "volume15mUSD": 292.79,
-          "takerBuysUSD": 172.81,
-          "takerSellsUSD": 9.74,
-          "takerSnapshotFresh": true,
+          "priceUSDT": 0.05615,
+          "price24hPct": -0.742,
+          "price6hPct": -2.855,
+          "price1hPct": 0.79,
+          "rvol15m": 0,
+          "volume15mUSD": 0,
+          "takerBuysUSD": null,
+          "takerSellsUSD": null,
+          "takerSnapshotFresh": false,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
           "indexPriority": null
@@ -222,7 +189,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -231,22 +198,22 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0xd21bc2291c1aef340f5265e257b18aa5dafed759",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "283845869327581311676112",
-          "deltaPct": 0.885,
-          "deltaUSD": 3712.42,
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "74814913023111637217894",
+          "deltaPct": 0.231,
+          "deltaUSD": 979.03,
           "interpretation": "Pool token balance INCREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
@@ -264,24 +231,24 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "157705302410612173847426",
-          "rawOut": "183387275275072284760929",
-          "rawNetOut": "25681972864460110913503",
-          "inCount": 22,
-          "outCount": 21,
+          "rawIn": "241109702062824481616119",
+          "rawOut": "313932972054075133433989",
+          "rawNetOut": "72823269991250651817870",
+          "inCount": 40,
+          "outCount": 35,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 335.89
+          "netOutUSD": 952.97
         },
         "spot": {
           "venue": "Gate Spot HANA_USDT",
-          "priceUSDT": 0.013079,
-          "price24hPct": -0.51,
-          "price6hPct": -1.209,
-          "price1hPct": -1.432,
-          "rvol15m": 0.308,
-          "volume15mUSD": 176.37,
-          "takerBuysUSD": 21.75,
-          "takerSellsUSD": 3.59,
+          "priceUSDT": 0.013086,
+          "price24hPct": -1.081,
+          "price6hPct": -0.856,
+          "price1hPct": 0.054,
+          "rvol15m": 0.023,
+          "volume15mUSD": 12.84,
+          "takerBuysUSD": 10.43,
+          "takerSellsUSD": 0,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -297,7 +264,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -306,12 +273,12 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
@@ -333,14 +300,14 @@
         "poolTransferFlow": null,
         "spot": {
           "venue": "Bitget Spot COLLECTUSDT",
-          "priceUSDT": 0.031187,
-          "price24hPct": 2.414,
-          "price6hPct": 2.734,
-          "price1hPct": 1.309,
-          "rvol15m": 2.417,
-          "volume15mUSD": 83948.85,
-          "takerBuysUSD": 60179.45,
-          "takerSellsUSD": 48513.43,
+          "priceUSDT": 0.031909,
+          "price24hPct": 6.751,
+          "price6hPct": 3.675,
+          "price1hPct": 2.315,
+          "rvol15m": 2.088,
+          "volume15mUSD": 72926.54,
+          "takerBuysUSD": 10936.67,
+          "takerSellsUSD": 36775.89,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -356,7 +323,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": true,
       "signalReasons": [
         "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
@@ -367,22 +334,22 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0xae02717e94c9b5bae817601a49b4584f58324015",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "-2389496890",
-          "deltaPct": -0.049,
-          "deltaUSD": -608.06,
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "-2088454315",
+          "deltaPct": -0.043,
+          "deltaUSD": -531.09,
           "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
@@ -405,7 +372,7 @@
           {
             "address": "0xab84ec52330eb5793a34fe990ef9361c3fb2ad57",
             "receiptNetUSDApprox": 12307.63,
-            "balanceSnapshotUSDApprox": 12366.92,
+            "balanceSnapshotUSDApprox": 12358.66,
             "txProof": [
               {
                 "tx": "0xaa075aa26f38576f8204093e774ab494e974fea571c79c02e3b5784dfc3c0b3f",
@@ -416,7 +383,7 @@
                 "raw": "48598752692"
               }
             ],
-            "firstDetectedUtc": "2026-12-25T15:42:35.408Z",
+            "firstDetectedUtc": "2026-12-25T16:38:22.094Z",
             "caution": "One-shot EOA net receipt; identity unknown and balance may predate receipt. P1 observational watch only unless independent evidence exists."
           }
         ],
@@ -432,24 +399,24 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "13504077024",
-          "rawOut": "11285543053",
-          "rawNetOut": "-2218533971",
-          "inCount": 30,
-          "outCount": 28,
+          "rawIn": "9949347964",
+          "rawOut": "12116954947",
+          "rawNetOut": "2167606983",
+          "inCount": 28,
+          "outCount": 30,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": -564.55
+          "netOutUSD": 551.22
         },
         "spot": {
           "venue": "Gate Spot LIGHT_USDT",
-          "priceUSDT": 0.25447,
-          "price24hPct": -1.426,
-          "price6hPct": 0.248,
-          "price1hPct": -0.559,
-          "rvol15m": 0.587,
-          "volume15mUSD": 339.21,
-          "takerBuysUSD": 33.58,
-          "takerSellsUSD": 17.29,
+          "priceUSDT": 0.2543,
+          "price24hPct": -0.275,
+          "price6hPct": 0.363,
+          "price1hPct": -0.067,
+          "rvol15m": 0.994,
+          "volume15mUSD": 568.03,
+          "takerBuysUSD": 14.79,
+          "takerSellsUSD": 249.48,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -465,7 +432,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -474,12 +441,12 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
@@ -501,14 +468,14 @@
         "poolTransferFlow": null,
         "spot": {
           "venue": "Bitget Spot APRUSDT",
-          "priceUSDT": 0.02345,
-          "price24hPct": 0.73,
-          "price6hPct": -2.088,
-          "price1hPct": 0.342,
-          "rvol15m": 0.11,
-          "volume15mUSD": 227.79,
-          "takerBuysUSD": 29.22,
-          "takerSellsUSD": 1371.16,
+          "priceUSDT": 0.02342,
+          "price24hPct": 0.601,
+          "price6hPct": -1.885,
+          "price1hPct": -0.128,
+          "rvol15m": 0.32,
+          "volume15mUSD": 651.39,
+          "takerBuysUSD": 60.96,
+          "takerSellsUSD": 514.45,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -524,7 +491,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": true,
       "signalReasons": [
         "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
@@ -535,23 +502,23 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0x5bd808ab85c124f99080da5f864edcb39950ede5",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "64322529471098801603091",
-          "deltaPct": 0.241,
-          "deltaUSD": 1040.67,
-          "interpretation": "Pool token balance INCREASED; swaps, LP and transfers unresolved"
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "-23684425047828704612282",
+          "deltaPct": -0.088,
+          "deltaUSD": -387.97,
+          "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
         "immediateReceiptTransferAttribution": [
@@ -573,7 +540,7 @@
           {
             "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
             "receiptNetUSDApprox": 21192.16,
-            "balanceSnapshotUSDApprox": 32800.4,
+            "balanceSnapshotUSDApprox": 33209.92,
             "txProof": [
               {
                 "tx": "0x3b0077938f210cbe0c4539d9e00e097c1646ce9a13ce2ce020ac25fb888dd603",
@@ -584,7 +551,7 @@
                 "raw": "1342465753424657534246574"
               }
             ],
-            "firstDetectedUtc": "2026-12-25T15:42:35.408Z",
+            "firstDetectedUtc": "2026-12-25T16:38:22.094Z",
             "caution": "One-shot EOA net receipt; identity unknown and balance may predate receipt. P1 observational watch only unless independent evidence exists."
           }
         ],
@@ -600,27 +567,27 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "58746898695543752650917",
-          "rawOut": "75539995018959764379212",
-          "rawNetOut": "16793096323416011728295",
-          "inCount": 33,
-          "outCount": 24,
+          "rawIn": "85836184506105861599140",
+          "rawOut": "95114262521941777283456",
+          "rawNetOut": "9278078015835915684316",
+          "inCount": 34,
+          "outCount": 35,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 271.7
+          "netOutUSD": 151.98
         },
         "spot": {
           "venue": "Gate Spot IN_USDT",
-          "priceUSDT": 0.016179,
-          "price24hPct": -1.112,
-          "price6hPct": -3.559,
-          "price1hPct": 0.142,
-          "rvol15m": 0.489,
-          "volume15mUSD": 154.9,
-          "takerBuysUSD": 257.53,
-          "takerSellsUSD": 61.46,
-          "takerSnapshotFresh": true,
+          "priceUSDT": 0.016381,
+          "price24hPct": -0.31,
+          "price6hPct": -2.296,
+          "price1hPct": 1.249,
+          "rvol15m": 1.642,
+          "volume15mUSD": 510.28,
+          "takerBuysUSD": null,
+          "takerSellsUSD": null,
+          "takerSnapshotFresh": false,
           "takerSampleComplete": true,
-          "spotVerdict": "VOLUME_ONLY_NOT_EDGE",
+          "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
           "indexPriority": null
         }
       }
@@ -633,7 +600,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": true,
       "signalReasons": [
         "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
@@ -644,12 +611,12 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 75108889,
-        "to": 75114891,
-        "head": 75114896,
+        "from": 75125597,
+        "to": 75131616,
+        "head": 75131621,
         "gap": {
-          "from": 63831218,
-          "to": 75108888
+          "from": 63843218,
+          "to": 75125596
         }
       },
       "evidence": {
@@ -712,7 +679,7 @@
           {
             "address": "0xd86cadb414171d1155aa88076504763f7de32805",
             "receiptNetUSDApprox": 27352.88,
-            "balanceSnapshotUSDApprox": 268462.62,
+            "balanceSnapshotUSDApprox": 271892.65,
             "txProof": [
               {
                 "tx": "0x8d3b8369690f703a02240c4692685c7cc9e4d51781465ba3ed3ad0605b7b14b7",
@@ -723,13 +690,13 @@
                 "raw": "349998708844000000000000"
               }
             ],
-            "firstDetectedUtc": "2026-12-25T15:42:35.408Z",
+            "firstDetectedUtc": "2026-12-25T16:38:22.094Z",
             "caution": "One-shot EOA net receipt; identity unknown and balance may predate receipt. P1 observational watch only unless independent evidence exists."
           },
           {
             "address": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
             "receiptNetUSDApprox": 26532.41,
-            "balanceSnapshotUSDApprox": 145328.97,
+            "balanceSnapshotUSDApprox": 115899.87,
             "txProof": [
               {
                 "tx": "0x42328f6aad5b0121d00b22059e2d1fd3fb82b7d00ac9064b06950548150a66fc",
@@ -756,13 +723,13 @@
                 "raw": "7872820754000000000000"
               }
             ],
-            "firstDetectedUtc": "2026-12-25T15:42:35.408Z",
+            "firstDetectedUtc": "2026-12-25T16:38:22.094Z",
             "caution": "One-shot EOA net receipt; identity unknown and balance may predate receipt. P1 observational watch only unless independent evidence exists."
           },
           {
             "address": "0xd44f05427fab669e5180cf31365dc1b1f272164b",
             "receiptNetUSDApprox": 70555.33,
-            "balanceSnapshotUSDApprox": 89076.82,
+            "balanceSnapshotUSDApprox": 90233.66,
             "txProof": [
               {
                 "tx": "0x4d48aabe29e028e2db171407ec0f9143f6b5b246b6a064236662fb7a58d172c4",
@@ -773,7 +740,7 @@
                 "raw": "866666666666670000000000"
               }
             ],
-            "firstDetectedUtc": "2026-12-25T15:42:35.408Z",
+            "firstDetectedUtc": "2026-12-25T16:38:22.094Z",
             "caution": "One-shot EOA net receipt; identity unknown and balance may predate receipt. P1 observational watch only unless independent evidence exists."
           }
         ],
@@ -789,24 +756,24 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "0",
-          "rawOut": "1461044023885107108440",
-          "rawNetOut": "1461044023885107108440",
-          "inCount": 0,
-          "outCount": 1,
+          "rawIn": "12212089116359279561724",
+          "rawOut": "13824422959366144759705",
+          "rawNetOut": "1612333843006865197981",
+          "inCount": 1,
+          "outCount": 8,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
           "netOutUSD": null
         },
         "spot": {
           "venue": "Gate Spot TRUST_USDT",
-          "priceUSDT": 0.08239,
-          "price24hPct": 8.651,
-          "price6hPct": 3.635,
-          "price1hPct": 1.191,
-          "rvol15m": 0.698,
-          "volume15mUSD": 2316.27,
-          "takerBuysUSD": 1489.03,
-          "takerSellsUSD": 196.87,
+          "priceUSDT": 0.08346,
+          "price24hPct": 2.117,
+          "price6hPct": 4.521,
+          "price1hPct": 1.299,
+          "rvol15m": 1.223,
+          "volume15mUSD": 4056.23,
+          "takerBuysUSD": 3384.1,
+          "takerSellsUSD": 447.01,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -816,40 +783,37 @@
     },
     {
       "symbol": "B2",
-      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "stage": "P0_NO_PREPARATION_EVIDENCE",
       "isFresh": true,
       "eligibleForEarlyResearch": true,
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
-      "earlyCandidate": true,
-      "signalReasons": [
-        "DEX_POOL_INVENTORY_DECLINE"
-      ],
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
+      "earlyCandidate": false,
+      "signalReasons": [],
       "negativeControls": [
-        "UNSCANNED_MIDDLE_BLOCK_GAP",
-        "POOL_MOVEMENT_ONLY_NOT_INDEPENDENT_ACCUMULATION"
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
       ],
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0xc1a780989734a0e5df875cebe410748562e1c5e6",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "-24325402756721071803645",
-          "deltaPct": -4.238,
-          "deltaUSD": -11418.34,
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "-7874766373224925270952",
+          "deltaPct": -1.433,
+          "deltaUSD": -3738.15,
           "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
@@ -867,24 +831,24 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "9756737968274817048434",
-          "rawOut": "13092948948305627283331",
-          "rawNetOut": "3336210980030810234897",
-          "inCount": 62,
-          "outCount": 79,
+          "rawIn": "33634380570545556900317",
+          "rawOut": "35050281680241518953702",
+          "rawNetOut": "1415901109695962053385",
+          "inCount": 151,
+          "outCount": 149,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 1566.02
+          "netOutUSD": 672.13
         },
         "spot": {
           "venue": "Gate Spot B2_USDT",
-          "priceUSDT": 0.4694,
-          "price24hPct": -4.961,
-          "price6hPct": 0.622,
-          "price1hPct": -0.021,
-          "rvol15m": 0.648,
-          "volume15mUSD": 312.18,
-          "takerBuysUSD": 664.89,
-          "takerSellsUSD": 220.77,
+          "priceUSDT": 0.4747,
+          "price24hPct": -3.595,
+          "price6hPct": 1.259,
+          "price1hPct": 1.129,
+          "rvol15m": 2.284,
+          "volume15mUSD": 1081.37,
+          "takerBuysUSD": 369.27,
+          "takerSellsUSD": 687.62,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -900,7 +864,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -909,12 +873,12 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
@@ -936,14 +900,14 @@
         "poolTransferFlow": null,
         "spot": {
           "venue": "Gate Spot CYS_USDT",
-          "priceUSDT": 0.0435,
-          "price24hPct": 1.541,
-          "price6hPct": 2.329,
-          "price1hPct": -1.091,
-          "rvol15m": 0.555,
-          "volume15mUSD": 1694.43,
-          "takerBuysUSD": 703.75,
-          "takerSellsUSD": 1029.56,
+          "priceUSDT": 0.04316,
+          "price24hPct": -0.645,
+          "price6hPct": -3.79,
+          "price1hPct": -0.782,
+          "rvol15m": 0.634,
+          "volume15mUSD": 1934.74,
+          "takerBuysUSD": 2423.2,
+          "takerSellsUSD": 621.72,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -959,7 +923,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -968,22 +932,22 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
           "pool": "0x90166b5795250fe7f0831e844121cc91799787e9",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "1065827571388833552271068",
-          "deltaPct": 2.182,
-          "deltaUSD": 14655.13,
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "59742401613921317436277",
+          "deltaPct": 0.12,
+          "deltaUSD": 823.25,
           "interpretation": "Pool token balance INCREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
@@ -1001,25 +965,25 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "332831560173495710200237",
-          "rawOut": "376620462618565461044213",
-          "rawNetOut": "43788902445069750843976",
-          "inCount": 36,
-          "outCount": 32,
+          "rawIn": "124541024664701773306846",
+          "rawOut": "186282123410408035495819",
+          "rawNetOut": "61741098745706262188973",
+          "inCount": 16,
+          "outCount": 17,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 602.1
+          "netOutUSD": 850.79
         },
         "spot": {
           "venue": "Gate Spot STBL_USDT",
-          "priceUSDT": 0.01375,
-          "price24hPct": -0.65,
-          "price6hPct": -4.448,
-          "price1hPct": -2.066,
-          "rvol15m": 1.47,
-          "volume15mUSD": 19.96,
-          "takerBuysUSD": 10.91,
-          "takerSellsUSD": 13.11,
-          "takerSnapshotFresh": true,
+          "priceUSDT": 0.01378,
+          "price24hPct": -0.289,
+          "price6hPct": -3.366,
+          "price1hPct": 0.218,
+          "rvol15m": 0,
+          "volume15mUSD": 0,
+          "takerBuysUSD": null,
+          "takerSellsUSD": null,
+          "takerSnapshotFresh": false,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
           "indexPriority": null
@@ -1034,7 +998,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -1043,12 +1007,12 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
@@ -1070,14 +1034,14 @@
         "poolTransferFlow": null,
         "spot": {
           "venue": "Bitget Spot BSBUSDT",
-          "priceUSDT": 0.06187,
-          "price24hPct": -5.166,
-          "price6hPct": -2.336,
-          "price1hPct": -2.475,
-          "rvol15m": 1.003,
-          "volume15mUSD": 1202.43,
-          "takerBuysUSD": 368.25,
-          "takerSellsUSD": 717.58,
+          "priceUSDT": 0.06166,
+          "price24hPct": -5.109,
+          "price6hPct": -2.974,
+          "price1hPct": -0.339,
+          "rvol15m": 0.483,
+          "volume15mUSD": 580.65,
+          "takerBuysUSD": 799.23,
+          "takerSellsUSD": 573.7,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
           "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
@@ -1093,83 +1057,7 @@
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
-      "earlyCandidate": false,
-      "signalReasons": [],
-      "negativeControls": [
-        "UNSCANNED_MIDDLE_BLOCK_GAP",
-        "LP_ROUND_TRIP_ZERO_NET"
-      ],
-      "chainWindow": {
-        "source": "LIVE_TIP",
-        "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
-        "gap": {
-          "from": 135456381,
-          "to": 141431140
-        }
-      },
-      "evidence": {
-        "poolBalance": {
-          "pool": "0x97620e003c03381eacbde7135f28d94303bb5672",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "-32547650445745914181240",
-          "deltaPct": -8.249,
-          "deltaUSD": -719.14,
-          "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
-        },
-        "watchedAddressOutflows": [],
-        "immediateReceiptTransferAttribution": [],
-        "immediateEoaNetReceipts": [],
-        "nonIndependentOrCustodyRiskCandidates": [],
-        "dynamicEoaAccumulation": [],
-        "watchedBalanceChanges": [],
-        "lp": {
-          "eventCount": 38,
-          "netPositions": 0,
-          "zeroNetRoundTrips": 19,
-          "removals": [],
-          "additions": [],
-          "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
-        },
-        "poolTransferFlow": {
-          "rawIn": "352013805061408119346769",
-          "rawOut": "381370989225735553486885",
-          "rawNetOut": "29357184164327434140116",
-          "inCount": 478,
-          "outCount": 509,
-          "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 648.65
-        },
-        "spot": {
-          "venue": "Gate Spot AIO_USDT",
-          "priceUSDT": 0.022095,
-          "price24hPct": 7.07,
-          "price6hPct": 4.236,
-          "price1hPct": 3.616,
-          "rvol15m": null,
-          "volume15mUSD": null,
-          "takerBuysUSD": 3020.59,
-          "takerSellsUSD": 1946.04,
-          "takerSnapshotFresh": true,
-          "takerSampleComplete": true,
-          "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
-          "indexPriority": null
-        }
-      }
-    },
-    {
-      "symbol": "STAR",
-      "stage": "P0_NO_PREPARATION_EVIDENCE",
-      "isFresh": true,
-      "eligibleForEarlyResearch": true,
-      "signalResearchOnly": true,
-      "verifiedCexOutflow": false,
-      "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -1178,22 +1066,22 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
-          "pool": "0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "150087266486877058096942",
-          "deltaPct": 1.105,
-          "deltaUSD": 5400.14,
+          "pool": "0x97620e003c03381eacbde7135f28d94303bb5672",
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "16210945885205931782815",
+          "deltaPct": 4.478,
+          "deltaUSD": 360,
           "interpretation": "Pool token balance INCREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
@@ -1211,40 +1099,40 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "176559689601140066103715",
-          "rawOut": "249627663901022351659975",
-          "rawNetOut": "73067974299882285556260",
-          "inCount": 72,
-          "outCount": 72,
+          "rawIn": "59053539657943162847169",
+          "rawOut": "69346199363154761263695",
+          "rawNetOut": "10292659705211598416526",
+          "inCount": 98,
+          "outCount": 121,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 2628.99
+          "netOutUSD": 228.57
         },
         "spot": {
-          "venue": "Gate Spot STAR_USDT",
-          "priceUSDT": 0.03598,
-          "price24hPct": -2.599,
-          "price6hPct": -1.289,
-          "price1hPct": 0.503,
-          "rvol15m": 0.873,
-          "volume15mUSD": 2947.73,
-          "takerBuysUSD": 2352.17,
-          "takerSellsUSD": 1852.32,
+          "venue": "Gate Spot AIO_USDT",
+          "priceUSDT": 0.022207,
+          "price24hPct": 7.738,
+          "price6hPct": 5.067,
+          "price1hPct": 0.507,
+          "rvol15m": null,
+          "volume15mUSD": null,
+          "takerBuysUSD": 253.17,
+          "takerSellsUSD": 400.3,
           "takerSnapshotFresh": true,
           "takerSampleComplete": true,
-          "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
+          "spotVerdict": "VOLUME_ONLY_NOT_EDGE",
           "indexPriority": null
         }
       }
     },
     {
-      "symbol": "LYN",
+      "symbol": "STAR",
       "stage": "P0_NO_PREPARATION_EVIDENCE",
       "isFresh": true,
       "eligibleForEarlyResearch": true,
       "signalResearchOnly": true,
       "verifiedCexOutflow": false,
       "predicted10x": false,
-      "observedAtUtc": "2026-12-25T15:42:43.989Z",
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
       "earlyCandidate": false,
       "signalReasons": [],
       "negativeControls": [
@@ -1253,22 +1141,22 @@
       "chainWindow": {
         "source": "LIVE_TIP",
         "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
         "gap": {
-          "from": 135456381,
-          "to": 141431140
+          "from": 135459981,
+          "to": 141438304
         }
       },
       "evidence": {
         "poolBalance": {
-          "pool": "0x302642976506d247c7017b85ddc89e3956f96ba1",
-          "fromBlock": 141373444,
-          "toBlock": 141434134,
-          "rawDelta": "-8006029419624977424544",
-          "deltaPct": -0.43,
-          "deltaUSD": -0.39,
+          "pool": "0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af",
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "-39657429070465754416113",
+          "deltaPct": -0.289,
+          "deltaUSD": -1441.94,
           "interpretation": "Pool token balance DECREASED; swaps, LP and transfers unresolved"
         },
         "watchedAddressOutflows": [],
@@ -1286,22 +1174,97 @@
           "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
         },
         "poolTransferFlow": {
-          "rawIn": "2219098968441224129990",
-          "rawOut": "5581357493501155370912",
-          "rawNetOut": "3362258525059931240922",
-          "inCount": 1,
-          "outCount": 1,
+          "rawIn": "141927776432595621184405",
+          "rawOut": "135950979924066908085354",
+          "rawNetOut": "-5976796508528713099051",
+          "inCount": 54,
+          "outCount": 47,
           "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
-          "netOutUSD": 0.17
+          "netOutUSD": -217.32
+        },
+        "spot": {
+          "venue": "Gate Spot STAR_USDT",
+          "priceUSDT": 0.03636,
+          "price24hPct": -1.942,
+          "price6hPct": -0.872,
+          "price1hPct": 1.056,
+          "rvol15m": 0.403,
+          "volume15mUSD": 1363.86,
+          "takerBuysUSD": 762.51,
+          "takerSellsUSD": 798.34,
+          "takerSnapshotFresh": true,
+          "takerSampleComplete": true,
+          "spotVerdict": "NO_VERIFIED_EARLY_SPOT_SIGNAL",
+          "indexPriority": null
+        }
+      }
+    },
+    {
+      "symbol": "LYN",
+      "stage": "P0_NO_PREPARATION_EVIDENCE",
+      "isFresh": true,
+      "eligibleForEarlyResearch": true,
+      "signalResearchOnly": true,
+      "verifiedCexOutflow": false,
+      "predicted10x": false,
+      "observedAtUtc": "2026-12-25T16:38:36.247Z",
+      "earlyCandidate": false,
+      "signalReasons": [],
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
+      ],
+      "chainWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 141438305,
+        "to": 141441582,
+        "head": 141441587,
+        "gap": {
+          "from": 135459981,
+          "to": 141438304
+        }
+      },
+      "evidence": {
+        "poolBalance": {
+          "pool": "0x302642976506d247c7017b85ddc89e3956f96ba1",
+          "fromBlock": 141434134,
+          "toBlock": 141441290,
+          "rawDelta": "2093017553861351066206",
+          "deltaPct": 0.113,
+          "deltaUSD": 0.11,
+          "interpretation": "Pool token balance INCREASED; swaps, LP and transfers unresolved"
+        },
+        "watchedAddressOutflows": [],
+        "immediateReceiptTransferAttribution": [],
+        "immediateEoaNetReceipts": [],
+        "nonIndependentOrCustodyRiskCandidates": [],
+        "dynamicEoaAccumulation": [],
+        "watchedBalanceChanges": [],
+        "lp": {
+          "eventCount": 0,
+          "netPositions": 0,
+          "zeroNetRoundTrips": 0,
+          "removals": [],
+          "additions": [],
+          "caveat": "LP position delta is liquidity-unit change within the scanned window, NOT USD market depth or confirmed directional intent."
+        },
+        "poolTransferFlow": {
+          "rawIn": "2093017553861351066206",
+          "rawOut": "0",
+          "rawNetOut": "-2093017553861351066206",
+          "inCount": 1,
+          "outCount": 0,
+          "caution": "Token pool net flow includes swaps AND LP activity, not independent evidence of depletion by trading",
+          "netOutUSD": -0.11
         },
         "spot": {
           "venue": "GeckoTerminal pool 0x302642976506d247c7017b85ddc89e3956f96ba1",
-          "priceUSDT": 0.0000491320025602208,
+          "priceUSDT": 0.0000511644228187427,
           "price24hPct": 0,
           "price6hPct": 0,
-          "price1hPct": -0.898,
-          "rvol15m": 0.213,
-          "volume15mUSD": 0.11,
+          "price1hPct": 10.582,
+          "rvol15m": null,
+          "volume15mUSD": null,
           "takerBuysUSD": null,
           "takerSellsUSD": null,
           "takerSnapshotFresh": false,
@@ -1312,122 +1275,6 @@
       }
     }
   ],
-  "newAlerts": [
-    {
-      "id": "ON_1798213363989_P1_ONCHAIN_PREPARATION_WATCH",
-      "symbol": "ON",
-      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
-      "firstSeenUtc": "2026-12-25T15:42:43.989Z",
-      "venue": "Gate Spot ON_USDT",
-      "priceAtFirstSeen": 0.07313,
-      "reasons": [
-        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX",
-        "WATCHED_ADDRESS_BALANCE_CHANGE"
-      ],
-      "proofWindow": {
-        "source": "LIVE_TIP",
-        "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
-        "gap": {
-          "from": 135456381,
-          "to": 141431140
-        }
-      },
-      "negativeControls": [
-        "UNSCANNED_MIDDLE_BLOCK_GAP",
-        "WALLET_BALANCE_NOT_TRACED_TO_DIRECT_TX_IN_RECENT_WINDOW"
-      ],
-      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
-      "followup": {},
-      "ruleVersion": "preparation-v1-unvalidated"
-    },
-    {
-      "id": "LIGHT_1798213363989_P1_ONCHAIN_PREPARATION_WATCH",
-      "symbol": "LIGHT",
-      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
-      "firstSeenUtc": "2026-12-25T15:42:43.989Z",
-      "venue": "Gate Spot LIGHT_USDT",
-      "priceAtFirstSeen": 0.25447,
-      "reasons": [
-        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
-      ],
-      "proofWindow": {
-        "source": "LIVE_TIP",
-        "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
-        "gap": {
-          "from": 135456381,
-          "to": 141431140
-        }
-      },
-      "negativeControls": [
-        "UNSCANNED_MIDDLE_BLOCK_GAP"
-      ],
-      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
-      "followup": {},
-      "ruleVersion": "preparation-v1-unvalidated"
-    },
-    {
-      "id": "IN_1798213363989_P1_ONCHAIN_PREPARATION_WATCH",
-      "symbol": "IN",
-      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
-      "firstSeenUtc": "2026-12-25T15:42:43.989Z",
-      "venue": "Gate Spot IN_USDT",
-      "priceAtFirstSeen": 0.016179,
-      "reasons": [
-        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
-      ],
-      "proofWindow": {
-        "source": "LIVE_TIP",
-        "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
-        "gap": {
-          "from": 135456381,
-          "to": 141431140
-        }
-      },
-      "negativeControls": [
-        "UNSCANNED_MIDDLE_BLOCK_GAP"
-      ],
-      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
-      "followup": {},
-      "ruleVersion": "preparation-v1-unvalidated"
-    },
-    {
-      "id": "B2_1798213363989_P1_ONCHAIN_PREPARATION_WATCH",
-      "symbol": "B2",
-      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
-      "firstSeenUtc": "2026-12-25T15:42:43.989Z",
-      "venue": "Gate Spot B2_USDT",
-      "priceAtFirstSeen": 0.4694,
-      "reasons": [
-        "DEX_POOL_INVENTORY_DECLINE"
-      ],
-      "proofWindow": {
-        "source": "LIVE_TIP",
-        "coverage": "SUCCESS",
-        "from": 141431141,
-        "to": 141434278,
-        "head": 141434283,
-        "gap": {
-          "from": 135456381,
-          "to": 141431140
-        }
-      },
-      "negativeControls": [
-        "UNSCANNED_MIDDLE_BLOCK_GAP",
-        "POOL_MOVEMENT_ONLY_NOT_INDEPENDENT_ACCUMULATION"
-      ],
-      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
-      "followup": {},
-      "ruleVersion": "preparation-v1-unvalidated"
-    }
-  ],
+  "newAlerts": [],
   "previousAlertCount": 494
 }
