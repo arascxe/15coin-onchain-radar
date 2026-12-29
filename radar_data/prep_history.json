@@ -30549,6 +30549,14 @@
           "returnPct": -0.181,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after72h": {
+          "candleCloseUtc": "2026-12-29T18:45:00.000Z",
+          "observedAtUtc": "2026-12-29T20:34:05.051Z",
+          "price": 0.26947,
+          "returnPct": 5.986,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -30600,6 +30608,14 @@
           "observedAtUtc": "2026-12-27T19:54:47.876Z",
           "price": 0.01658,
           "returnPct": 1.128,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
+        },
+        "after72h": {
+          "candleCloseUtc": "2026-12-29T18:45:00.000Z",
+          "observedAtUtc": "2026-12-29T20:34:05.051Z",
+          "price": 0.015143,
+          "returnPct": -7.636,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
         }
@@ -32217,6 +32233,14 @@
           "returnPct": 0.962,
           "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
           "toleranceMinutes": 15
+        },
+        "after6h": {
+          "candleCloseUtc": "2026-12-29T18:45:00.000Z",
+          "observedAtUtc": "2026-12-29T20:34:05.051Z",
+          "price": 0.0132,
+          "returnPct": -2.367,
+          "basis": "ACTUAL_VENUE_15M_CANDLE_AT_TARGET",
+          "toleranceMinutes": 15
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
@@ -32294,29 +32318,66 @@
         }
       },
       "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "HANA_1798576710798_P1_ONCHAIN_PREPARATION_WATCH",
+      "symbol": "HANA",
+      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "firstSeenUtc": "2026-12-29T20:38:30.798Z",
+      "venue": "Gate Spot HANA_USDT",
+      "priceAtFirstSeen": 0.012546,
+      "reasons": [
+        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 142237585,
+        "to": 142240855,
+        "head": 142240860,
+        "gap": {
+          "from": 135639981,
+          "to": 142237584
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {},
+      "ruleVersion": "preparation-v1-unvalidated"
+    },
+    {
+      "id": "TRUST_1798576710798_P1_ONCHAIN_PREPARATION_WATCH",
+      "symbol": "TRUST",
+      "stage": "P1_ONCHAIN_PREPARATION_WATCH",
+      "firstSeenUtc": "2026-12-29T20:38:30.798Z",
+      "venue": "Gate Spot TRUST_USDT",
+      "priceAtFirstSeen": 0.07673,
+      "reasons": [
+        "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX",
+        "SPOT_FIRST_IGNITION_CANDIDATE"
+      ],
+      "proofWindow": {
+        "source": "LIVE_TIP",
+        "coverage": "SUCCESS",
+        "from": 76925576,
+        "to": 76931587,
+        "head": 76931592,
+        "gap": {
+          "from": 64443218,
+          "to": 76925575
+        }
+      },
+      "negativeControls": [
+        "UNSCANNED_MIDDLE_BLOCK_GAP"
+      ],
+      "caveat": "Research alert only. CEX attribution unverified. No trading recommendation.",
+      "followup": {},
+      "ruleVersion": "preparation-v1-unvalidated"
     }
   ],
   "observations": [
-    {
-      "atUtc": "2026-12-15T19:36:59.919Z",
-      "stages": {
-        "ON": "P1_ONCHAIN_PREPARATION_WATCH",
-        "DOS": "P0_NO_PREPARATION_EVIDENCE",
-        "HANA": "P0_NO_PREPARATION_EVIDENCE",
-        "COLLECT": "P1_ONCHAIN_PREPARATION_WATCH",
-        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
-        "APR": "P0_NO_PREPARATION_EVIDENCE",
-        "IN": "P0_NO_PREPARATION_EVIDENCE",
-        "TRUST": "P1_ONCHAIN_PREPARATION_WATCH",
-        "B2": "P1_ONCHAIN_PREPARATION_WATCH",
-        "CYS": "P0_NO_PREPARATION_EVIDENCE",
-        "STBL": "P0_NO_PREPARATION_EVIDENCE",
-        "BSB": "SPOT_ONLY_NOT_PREPARATION",
-        "AIO": "P0_NO_PREPARATION_EVIDENCE",
-        "STAR": "P0_NO_PREPARATION_EVIDENCE",
-        "LYN": "P0_NO_PREPARATION_EVIDENCE"
-      }
-    },
     {
       "atUtc": "2026-12-15T21:36:53.985Z",
       "stages": {
@@ -35786,6 +35847,26 @@
         "COLLECT": "P1_ONCHAIN_PREPARATION_WATCH",
         "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
         "APR": "P0_NO_PREPARATION_EVIDENCE",
+        "IN": "P1_ONCHAIN_PREPARATION_WATCH",
+        "TRUST": "P1_ONCHAIN_PREPARATION_WATCH",
+        "B2": "P0_NO_PREPARATION_EVIDENCE",
+        "CYS": "P0_NO_PREPARATION_EVIDENCE",
+        "STBL": "P0_NO_PREPARATION_EVIDENCE",
+        "BSB": "P0_NO_PREPARATION_EVIDENCE",
+        "AIO": "P0_NO_PREPARATION_EVIDENCE",
+        "STAR": "P0_NO_PREPARATION_EVIDENCE",
+        "LYN": "P0_NO_PREPARATION_EVIDENCE"
+      }
+    },
+    {
+      "atUtc": "2026-12-29T20:38:30.798Z",
+      "stages": {
+        "ON": "P0_NO_PREPARATION_EVIDENCE",
+        "DOS": "P0_NO_PREPARATION_EVIDENCE",
+        "HANA": "P1_ONCHAIN_PREPARATION_WATCH",
+        "COLLECT": "P1_ONCHAIN_PREPARATION_WATCH",
+        "LIGHT": "P0_NO_PREPARATION_EVIDENCE",
+        "APR": "SPOT_ONLY_NOT_PREPARATION",
         "IN": "P1_ONCHAIN_PREPARATION_WATCH",
         "TRUST": "P1_ONCHAIN_PREPARATION_WATCH",
         "B2": "P0_NO_PREPARATION_EVIDENCE",
