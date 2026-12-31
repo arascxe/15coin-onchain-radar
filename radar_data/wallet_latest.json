@@ -1,63 +1,23 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-31T03:05:42.848Z",
+  "asOfUtc": "2026-12-31T05:38:13.242Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 142484616,
+  "snapshotBlock": 142504942,
   "snapshotBlocks": {
-    "bsc": 142484616,
-    "base": 77479832
+    "bsc": 142504942,
+    "base": 77525585
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
   "candidates": [],
   "recentLargeEoaReceipts": [
     {
-      "symbol": "COLLECT",
-      "chain": "bsc",
-      "address": "0x5ae5e5278ce81a34b1fdfb737f7a6adaf8d110c4",
-      "ownerVerified": false,
-      "receiptNetUSDApprox": 10013.34,
-      "balanceSnapshotUSDApprox": 12461.6,
-      "txProof": [
-        {
-          "tx": "0xc53e5ddd60c5b50570dd64a14f21cf6a03617371bc118cc1f302c717372d67fd",
-          "block": 142294072,
-          "logIndex": 689,
-          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
-          "to": "0x5ae5e5278ce81a34b1fdfb737f7a6adaf8d110c4",
-          "raw": "88308690024491462394899"
-        },
-        {
-          "tx": "0xc53e5ddd60c5b50570dd64a14f21cf6a03617371bc118cc1f302c717372d67fd",
-          "block": 142294072,
-          "logIndex": 696,
-          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
-          "to": "0x5ae5e5278ce81a34b1fdfb737f7a6adaf8d110c4",
-          "raw": "39809391692220022080342"
-        },
-        {
-          "tx": "0xc53e5ddd60c5b50570dd64a14f21cf6a03617371bc118cc1f302c717372d67fd",
-          "block": 142294072,
-          "logIndex": 706,
-          "from": "0x238a358808379702088667322f80ac48bad5e6c4",
-          "to": "0x5ae5e5278ce81a34b1fdfb737f7a6adaf8d110c4",
-          "raw": "2093618207081983909921"
-        }
-      ],
-      "firstDetectedUtc": "2026-12-31T03:05:42.848Z",
-      "blockWindow": {
-        "from": 142293560,
-        "to": 142296700
-      },
-      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
-    },
-    {
       "symbol": "IN",
       "chain": "bsc",
       "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
       "ownerVerified": false,
       "receiptNetUSDApprox": 21192.16,
-      "balanceSnapshotUSDApprox": 39847.75,
+      "balanceSnapshotUSDApprox": 39870.92,
       "txProof": [
         {
           "tx": "0x3b0077938f210cbe0c4539d9e00e097c1646ce9a13ce2ce020ac25fb888dd603",
@@ -68,7 +28,7 @@
           "raw": "1342465753424657534246574"
         }
       ],
-      "firstDetectedUtc": "2026-12-31T03:05:42.848Z",
+      "firstDetectedUtc": "2026-12-31T05:38:13.242Z",
       "blockWindow": {
         "from": 141096275,
         "to": 141099506
@@ -77,18 +37,24 @@
     }
   ],
   "counts": {
-    "newRecipients": 36,
-    "oneShotLargeEoaReceipts": 2,
-    "trackedEOAs": 123,
-    "contractCandidatesSkipped": 25,
+    "newRecipients": 33,
+    "oneShotLargeEoaReceipts": 1,
+    "trackedEOAs": 122,
+    "contractCandidatesSkipped": 27,
     "codeReads": 121,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
-    "excludedKnownCustodyCandidates": 3
+    "excludedKnownCustodyCandidates": 5
   },
   "excludedRecipientRoles": [
     {
-      "symbol": "COLLECT",
+      "symbol": "LIGHT",
+      "chain": "bsc",
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "reason": "KNOWN_LABELED_CEX_ADDRESS"
+    },
+    {
+      "symbol": "APR",
       "chain": "bsc",
       "address": "0x238a358808379702088667322f80ac48bad5e6c4",
       "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
@@ -104,6 +70,12 @@
       "chain": "bsc",
       "address": "0x238a358808379702088667322f80ac48bad5e6c4",
       "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "TRUST",
+      "chain": "base",
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "reason": "BSC_EXCHANGE_TAG_CANNOT_BE_REUSED_ON_BASE_OWNERSHIP_UNVERIFIED"
     }
   ],
   "caveats": [
