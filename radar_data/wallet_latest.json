@@ -1,11 +1,11 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-31T13:36:17.080Z",
+  "asOfUtc": "2026-12-31T15:36:49.567Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 142568636,
+  "snapshotBlock": 142584693,
   "snapshotBlocks": {
-    "bsc": 142568636,
-    "base": 77669003
+    "bsc": 142584693,
+    "base": 77705166
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
@@ -17,7 +17,7 @@
       "address": "0xb6c584a5590723bbe07b05ba4d309857cba03afd",
       "ownerVerified": false,
       "receiptNetUSDApprox": 415009.73,
-      "balanceSnapshotUSDApprox": 416918.72,
+      "balanceSnapshotUSDApprox": 368266.05,
       "txProof": [
         {
           "tx": "0x7da55270ab262568ee3e2f00962996660330847b97a4b5ba0ba0b1dc5015fe21",
@@ -28,34 +28,10 @@
           "raw": "9981234129831260000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-31T13:36:17.080Z",
+      "firstDetectedUtc": "2026-12-31T15:36:49.567Z",
       "blockWindow": {
         "from": 142542338,
         "to": 142545509
-      },
-      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
-    },
-    {
-      "symbol": "TRUST",
-      "chain": "base",
-      "address": "0xe1abaa4f4c2ba5f25feb3937329c1369932b5983",
-      "ownerVerified": false,
-      "receiptNetUSDApprox": 11372.05,
-      "balanceSnapshotUSDApprox": 23975.36,
-      "txProof": [
-        {
-          "tx": "0xb7efd84416e5fb8fc6c41174dc4a7b0f514992afc38ac9477f50b9ff180436a3",
-          "block": 77577692,
-          "logIndex": 0,
-          "from": "0x31ea6fa48b8098b906e9ad7d68f0af8c14788ba1",
-          "to": "0xe1abaa4f4c2ba5f25feb3937329c1369932b5983",
-          "raw": "180451412899460000000000"
-        }
-      ],
-      "firstDetectedUtc": "2026-12-31T13:36:17.080Z",
-      "blockWindow": {
-        "from": 77573390,
-        "to": 77579400
       },
       "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
     },
@@ -65,7 +41,7 @@
       "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
       "ownerVerified": false,
       "receiptNetUSDApprox": 21192.16,
-      "balanceSnapshotUSDApprox": 39245.36,
+      "balanceSnapshotUSDApprox": 38879.81,
       "txProof": [
         {
           "tx": "0x3b0077938f210cbe0c4539d9e00e097c1646ce9a13ce2ce020ac25fb888dd603",
@@ -76,7 +52,7 @@
           "raw": "1342465753424657534246574"
         }
       ],
-      "firstDetectedUtc": "2026-12-31T13:36:17.080Z",
+      "firstDetectedUtc": "2026-12-31T15:36:49.567Z",
       "blockWindow": {
         "from": 141096275,
         "to": 141099506
@@ -85,16 +61,22 @@
     }
   ],
   "counts": {
-    "newRecipients": 39,
-    "oneShotLargeEoaReceipts": 3,
-    "trackedEOAs": 116,
-    "contractCandidatesSkipped": 33,
-    "codeReads": 116,
+    "newRecipients": 38,
+    "oneShotLargeEoaReceipts": 2,
+    "trackedEOAs": 119,
+    "contractCandidatesSkipped": 30,
+    "codeReads": 117,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
-    "excludedKnownCustodyCandidates": 4
+    "excludedKnownCustodyCandidates": 6
   },
   "excludedRecipientRoles": [
+    {
+      "symbol": "COLLECT",
+      "chain": "bsc",
+      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
     {
       "symbol": "COLLECT",
       "chain": "bsc",
@@ -118,6 +100,12 @@
       "chain": "bsc",
       "address": "0x238a358808379702088667322f80ac48bad5e6c4",
       "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "TRUST",
+      "chain": "base",
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+      "reason": "BSC_EXCHANGE_TAG_CANNOT_BE_REUSED_ON_BASE_OWNERSHIP_UNVERIFIED"
     }
   ],
   "caveats": [
