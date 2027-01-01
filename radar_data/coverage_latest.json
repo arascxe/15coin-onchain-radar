@@ -1,6 +1,6 @@
 {
   "schema": "15coin-evidence-coverage-v1",
-  "asOfUtc": "2027-01-01T04:40:09.165Z",
+  "asOfUtc": "2027-01-01T08:36:59.292Z",
   "status": "LIVE_SNAPSHOT_WITH_KNOWN_LIMITS",
   "objective": "Evidence review and data coverage for exactly 15 symbols; NO validated 5x/10x predictor or trading signal",
   "meaning": "All coverage fields explicitly typed. UNKNOWN never equals no movement or verified preparation.",
@@ -8,8 +8,8 @@
     "requested": 15,
     "ohlcv": 13,
     "exchangeLabeledWalletSnapshot": 15,
-    "exchangeWalletDeltaComparable": 15,
-    "labeledWalletBalanceDecline": 1,
+    "exchangeWalletDeltaComparable": 0,
+    "labeledWalletBalanceDecline": 0,
     "poolBalanceSnapshot": 10,
     "takerTape15mComplete": 10,
     "orderbookSnapshot": 13,
@@ -19,22 +19,22 @@
     "verifiedCexOutflow": 0,
     "independentSpotBuyReview": 0,
     "decisions": {
-      "NO_VERIFIED_EARLY_SIGNAL": 10,
-      "ONCHAIN_PREPARATION_REVIEW_NOT_PROVEN": 3,
+      "ONCHAIN_PREPARATION_REVIEW_NOT_PROVEN": 4,
+      "NO_VERIFIED_EARLY_SIGNAL": 9,
       "DATA_INCOMPLETE": 2
     }
   },
   "coins": [
     {
       "symbol": "ON",
-      "decision": "NO_VERIFIED_EARLY_SIGNAL",
-      "preparationStage": "SPOT_ONLY_NOT_PREPARATION",
+      "decision": "ONCHAIN_PREPARATION_REVIEW_NOT_PROVEN",
+      "preparationStage": "P1_ONCHAIN_PREPARATION_WATCH",
       "signalResearchOnly": true,
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
-        "labeledWalletBalanceDecline": true,
+        "exchangeWalletDeltaComparable": false,
+        "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": true,
         "orderbookSnapshot": true,
@@ -48,57 +48,38 @@
       "venue": "Gate Spot ON_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.07038,
-        "change24hPct": 0.687,
-        "rvol15m": 17.636,
-        "last15mBuysUSD": 5403.92,
-        "last15mSellsUSD": 5726.68,
-        "askDepth2pctUSD": 826.42,
+        "priceUSDT": 0.07958,
+        "change24hPct": 13.104,
+        "rvol15m": 9.337,
+        "last15mBuysUSD": 5419.05,
+        "last15mSellsUSD": 2183.34,
+        "askDepth2pctUSD": 1114.17,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
-          "WATCHED_ADDRESS_BALANCE_CHANGE",
-          "SPOT_FIRST_IGNITION_CANDIDATE"
+          "DEX_POOL_INVENTORY_DECLINE",
+          "WATCHED_ADDRESS_BALANCE_CHANGE"
         ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": -10101.54,
-            "deltaUSDAtCurrentPrice": -710.95,
-            "movement": "LABELED_BALANCE_DECREASE",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
-        "LABELED_WALLET_BALANCE_DECREASE_NOT_PROOF_OF_TOTAL_CEX_OUTFLOW",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:35:20.073Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:33:38.487Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -109,7 +90,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": true,
@@ -124,53 +105,35 @@
       "venue": "Gate Spot DOS_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.05579,
-        "change24hPct": -4.009,
-        "rvol15m": 4.493,
-        "last15mBuysUSD": 323.88,
-        "last15mSellsUSD": 71.88,
-        "askDepth2pctUSD": 1648.66,
+        "priceUSDT": 0.05568,
+        "change24hPct": -0.411,
+        "rvol15m": 2.017,
+        "last15mBuysUSD": 0,
+        "last15mSellsUSD": 68.35,
+        "askDepth2pctUSD": 1654.98,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:36:21.709Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:32:13.197Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -181,7 +144,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": false,
@@ -196,41 +159,23 @@
       "venue": "Gate Spot HANA_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.012627,
-        "change24hPct": -3.018,
+        "priceUSDT": 0.012645,
+        "change24hPct": -0.917,
         "rvol15m": 0,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
-        "askDepth2pctUSD": 1195.41,
+        "askDepth2pctUSD": 1177.73,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
@@ -238,12 +183,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T03:44:18.963Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T06:17:56.768Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -254,7 +199,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": false,
         "takerTape15mComplete": true,
@@ -269,56 +214,38 @@
       "venue": "Bitget Spot COLLECTUSDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.04206,
-        "change24hPct": 7.968,
-        "rvol15m": 0.126,
-        "last15mBuysUSD": 1776.95,
-        "last15mSellsUSD": 1884.29,
-        "askDepth2pctUSD": 11477.67,
+        "priceUSDT": 0.041486,
+        "change24hPct": -7.304,
+        "rvol15m": 1.04,
+        "last15mBuysUSD": 7842.66,
+        "last15mSellsUSD": 26785.65,
+        "askDepth2pctUSD": 17042.63,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 1,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
           "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
         ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 263810.75625,
-            "deltaUSDAtCurrentPrice": 11095.88,
-            "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "POOL_BALANCE_SNAPSHOT_NOT_AVAILABLE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:36:52.588Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:33:51.800Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -329,7 +256,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": true,
@@ -344,55 +271,35 @@
       "venue": "Gate Spot LIGHT_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.26943,
-        "change24hPct": 1.027,
-        "rvol15m": 0.906,
-        "last15mBuysUSD": 199.92,
-        "last15mSellsUSD": 19.95,
-        "askDepth2pctUSD": 2409.55,
+        "priceUSDT": 0.26959,
+        "change24hPct": 0,
+        "rvol15m": 0.37,
+        "last15mBuysUSD": 35.54,
+        "last15mSellsUSD": 61.39,
+        "askDepth2pctUSD": 2607.71,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
-        "evidenceCodes": [
-          "WATCHED_ADDRESS_BALANCE_CHANGE"
-        ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 6504.954464,
-            "deltaUSDAtCurrentPrice": 1752.63,
-            "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "evidenceCodes": [],
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:31:06.648Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:32:43.029Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -403,7 +310,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": false,
         "takerTape15mComplete": false,
@@ -418,42 +325,24 @@
       "venue": "Bitget Spot APRUSDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.02248,
-        "change24hPct": -4.177,
-        "rvol15m": 0.304,
+        "priceUSDT": 0.02229,
+        "change24hPct": -2.065,
+        "rvol15m": 0,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
-        "askDepth2pctUSD": 9855.62,
+        "askDepth2pctUSD": 9420.28,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "POOL_BALANCE_SNAPSHOT_NOT_AVAILABLE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
@@ -461,12 +350,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:25:51.896Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:11:08.131Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -477,10 +366,10 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
-        "takerTape15mComplete": true,
+        "takerTape15mComplete": false,
         "orderbookSnapshot": true,
         "priorityIndexCurrent": false,
         "liveChainTip": true,
@@ -492,55 +381,38 @@
       "venue": "Gate Spot IN_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.01538,
-        "change24hPct": -1.004,
+        "priceUSDT": 0.01536,
+        "change24hPct": -0.948,
         "rvol15m": 0,
-        "last15mBuysUSD": 23.36,
-        "last15mSellsUSD": 123.54,
-        "askDepth2pctUSD": 4857.95,
+        "last15mBuysUSD": null,
+        "last15mSellsUSD": null,
+        "askDepth2pctUSD": 4449.5,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 1,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
           "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
         ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
+        "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:34:24.613Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:01:36.140Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -551,7 +423,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": false,
         "takerTape15mComplete": true,
@@ -566,56 +438,38 @@
       "venue": "Gate Spot TRUST_USDT",
       "chain": "base",
       "observations": {
-        "priceUSDT": 0.06746,
-        "change24hPct": 11.247,
-        "rvol15m": 0.846,
-        "last15mBuysUSD": 3427.56,
-        "last15mSellsUSD": 1748.38,
-        "askDepth2pctUSD": 6251.62,
+        "priceUSDT": 0.06572,
+        "change24hPct": 4.284,
+        "rvol15m": 0.905,
+        "last15mBuysUSD": 2112.86,
+        "last15mSellsUSD": 1122.73,
+        "askDepth2pctUSD": 5543.19,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 13148865,
-        "unverifiedEOAWithGrowth": 1,
+        "historicMissingBlocks": 13207927,
+        "unverifiedEOAWithGrowth": 2,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
           "ONE_SHOT_LARGE_EOA_NET_RECEIPT_WITH_TX"
         ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 1,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 77902889,
-            "toBlock": 77940155
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 1,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 77902889,
-            "toBlock": 77940155
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "POOL_BALANCE_SNAPSHOT_NOT_AVAILABLE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:35:32.470Z",
-        "chainTipFrom": 77934083,
-        "chainTipTo": 77940092
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:33:32.293Z",
+        "chainTipFrom": 78005145,
+        "chainTipTo": 78011151
       }
     },
     {
@@ -626,10 +480,10 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
-        "takerTape15mComplete": false,
+        "takerTape15mComplete": true,
         "orderbookSnapshot": true,
         "priorityIndexCurrent": false,
         "liveChainTip": true,
@@ -641,56 +495,35 @@
       "venue": "Gate Spot B2_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.4636,
-        "change24hPct": -0.022,
-        "rvol15m": 0.103,
-        "last15mBuysUSD": null,
-        "last15mSellsUSD": null,
-        "askDepth2pctUSD": 4792.23,
+        "priceUSDT": 0.4605,
+        "change24hPct": -1.053,
+        "rvol15m": 0.564,
+        "last15mBuysUSD": 0,
+        "last15mSellsUSD": 99.58,
+        "askDepth2pctUSD": 8535.87,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
-        "evidenceCodes": [
-          "WATCHED_ADDRESS_BALANCE_CHANGE"
-        ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 19880,
-            "deltaUSDAtCurrentPrice": 9216.37,
-            "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "evidenceCodes": [],
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
-        "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:20:51.766Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:31:37.075Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -701,7 +534,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": false,
         "takerTape15mComplete": true,
@@ -716,54 +549,36 @@
       "venue": "Gate Spot CYS_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.04164,
-        "change24hPct": -1.163,
-        "rvol15m": 2.364,
-        "last15mBuysUSD": 85.36,
-        "last15mSellsUSD": 277.55,
-        "askDepth2pctUSD": 2537.68,
+        "priceUSDT": 0.0412,
+        "change24hPct": -0.266,
+        "rvol15m": 0,
+        "last15mBuysUSD": 0,
+        "last15mSellsUSD": 66.04,
+        "askDepth2pctUSD": 1886.57,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "POOL_BALANCE_SNAPSHOT_NOT_AVAILABLE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:28:59.815Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:33:23.462Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -774,7 +589,7 @@
       "coverage": {
         "ohlcv": false,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": false,
@@ -789,8 +604,8 @@
       "venue": "Gate Spot STBL_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.01344,
-        "change24hPct": 0.074,
+        "priceUSDT": 0.0134,
+        "change24hPct": 0.149,
         "rvol15m": null,
         "last15mBuysUSD": null,
         "last15mSellsUSD": null,
@@ -798,33 +613,15 @@
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "SPOT_OHLCV_MISSING_OR_STALE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "NO_FRESH_FULLY_MEASURED_BOOK",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
@@ -833,12 +630,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T03:45:28.971Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:30:45.735Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -849,7 +646,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": false,
         "takerTape15mComplete": true,
@@ -864,54 +661,36 @@
       "venue": "Bitget Spot BSBUSDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.05785,
-        "change24hPct": -1.716,
-        "rvol15m": 0.037,
-        "last15mBuysUSD": 11.81,
-        "last15mSellsUSD": 0,
-        "askDepth2pctUSD": 8344.67,
+        "priceUSDT": 0.05892,
+        "change24hPct": 0.735,
+        "rvol15m": 2.365,
+        "last15mBuysUSD": 268.81,
+        "last15mSellsUSD": 227.05,
+        "askDepth2pctUSD": 8164.41,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "POOL_BALANCE_SNAPSHOT_NOT_AVAILABLE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:31:50.743Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:33:11.306Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -922,7 +701,7 @@
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": true,
@@ -937,64 +716,46 @@
       "venue": "Gate Spot AIO_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.027893,
-        "change24hPct": 7.165,
-        "rvol15m": 14.595,
-        "last15mBuysUSD": 280.61,
-        "last15mSellsUSD": 541.61,
-        "askDepth2pctUSD": 650.69,
+        "priceUSDT": 0.02778,
+        "change24hPct": 7.126,
+        "rvol15m": 8.948,
+        "last15mBuysUSD": 259.82,
+        "last15mSellsUSD": 188.5,
+        "askDepth2pctUSD": 814.32,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:35:36.444Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:26:21.986Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
       "symbol": "STAR",
       "decision": "NO_VERIFIED_EARLY_SIGNAL",
-      "preparationStage": "LATE_ACTIVITY_NOT_EARLY",
+      "preparationStage": "P0_NO_PREPARATION_EVIDENCE",
       "signalResearchOnly": true,
       "coverage": {
         "ohlcv": true,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": true,
@@ -1009,59 +770,37 @@
       "venue": "Gate Spot STAR_USDT",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.05583,
-        "change24hPct": 66.706,
-        "rvol15m": 3.108,
-        "last15mBuysUSD": 6390.91,
-        "last15mSellsUSD": 6245.37,
-        "askDepth2pctUSD": 795.51,
+        "priceUSDT": 0.04914,
+        "change24hPct": 49.271,
+        "rvol15m": 1.177,
+        "last15mBuysUSD": 2595.52,
+        "last15mSellsUSD": 2434.68,
+        "askDepth2pctUSD": 841.74,
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [
-          "DEX_POOL_INVENTORY_DECLINE",
-          "WATCHED_ADDRESS_OUTFLOW_TX",
-          "WATCHED_ADDRESS_BALANCE_CHANGE",
-          "NET_LP_POSITION_ADDITION",
-          "SPOT_FIRST_IGNITION_CANDIDATE"
+          "WATCHED_ADDRESS_BALANCE_CHANGE"
         ],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 89276.14246,
-            "deltaUSDAtCurrentPrice": 4984.29,
-            "movement": "LABELED_BALANCE_INCREASE",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
         "UNSCANNED_HISTORICAL_BLOCK_GAP",
         "CEX_NET_OUTFLOW_NOT_ATTRIBUTED",
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
-        "mostRecentTapeUtc": "2027-01-01T04:37:15.826Z",
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
+        "mostRecentTapeUtc": "2027-01-01T08:33:24.897Z",
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     },
     {
@@ -1072,7 +811,7 @@
       "coverage": {
         "ohlcv": false,
         "exchangeLabeledWalletSnapshot": true,
-        "exchangeWalletDeltaComparable": true,
+        "exchangeWalletDeltaComparable": false,
         "labeledWalletBalanceDecline": false,
         "poolBalanceSnapshot": true,
         "takerTape15mComplete": false,
@@ -1087,7 +826,7 @@
       "venue": "GeckoTerminal pool 0x302642976506d247c7017b85ddc89e3956f96ba1",
       "chain": "bsc",
       "observations": {
-        "priceUSDT": 0.0000299161190575156,
+        "priceUSDT": 0.0000283734444960198,
         "change24hPct": null,
         "rvol15m": null,
         "last15mBuysUSD": null,
@@ -1096,33 +835,15 @@
         "indexAsOfUtc": null,
         "indexSpotPriority": [],
         "trackedSpotIndexWeight": null,
-        "historicMissingBlocks": 6944359,
+        "historicMissingBlocks": 6972323,
         "unverifiedEOAWithGrowth": 0,
         "netLpRemovalPositions": 0,
         "evidenceCodes": [],
-        "exchangeLabeledWalletChanges": [
-          {
-            "exchange": "Gate",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          },
-          {
-            "exchange": "Bitget",
-            "trackedWallets": 2,
-            "deltaToken": 0,
-            "deltaUSDAtCurrentPrice": 0,
-            "movement": "UNCHANGED",
-            "fromBlock": 142672542,
-            "toBlock": 142689096
-          }
-        ]
+        "exchangeLabeledWalletChanges": null
       },
       "limitations": [
         "SPOT_OHLCV_MISSING_OR_STALE",
+        "LABELED_EXCHANGE_WALLET_BASELINE_NOT_READY",
         "NO_COMPLETE_FRESH_15M_TAKER_TAPE",
         "NO_FRESH_FULLY_MEASURED_BOOK",
         "INDEX_VENUE_PRIORITY_UNKNOWN",
@@ -1131,12 +852,12 @@
         "INDEPENDENT_SPOT_BUY_PRESSURE_NOT_CONFIRMED"
       ],
       "evidenceProvenance": {
-        "spotAsOfUtc": "2027-01-01T04:37:13.143Z",
-        "prepAsOfUtc": "2027-01-01T04:40:08.950Z",
-        "healthAsOfUtc": "2027-01-01T04:40:09.058Z",
+        "spotAsOfUtc": "2027-01-01T08:34:02.184Z",
+        "prepAsOfUtc": "2027-01-01T08:36:59.066Z",
+        "healthAsOfUtc": "2027-01-01T08:36:59.186Z",
         "mostRecentTapeUtc": null,
-        "chainTipFrom": 142685740,
-        "chainTipTo": 142688908
+        "chainTipFrom": 142717304,
+        "chainTipTo": 142720467
       }
     }
   ]
