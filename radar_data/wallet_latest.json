@@ -1,11 +1,11 @@
 {
   "schema": "15coin-dynamic-wallet-latest-v1",
-  "asOfUtc": "2026-12-31T23:50:35.134Z",
+  "asOfUtc": "2027-01-01T00:35:50.810Z",
   "status": "SNAPSHOT_ATTEMPTED",
-  "snapshotBlock": 142650504,
+  "snapshotBlock": 142656538,
   "snapshotBlocks": {
-    "bsc": 142650504,
-    "base": 77853294
+    "bsc": 142656538,
+    "base": 77866872
   },
   "source": "Read-only BSC official and Base public eth_getCode / ERC20.balanceOf; candidate recipients from BSC block receipts and Base eth_getLogs",
   "dataFresh": true,
@@ -17,7 +17,7 @@
       "address": "0xb6c584a5590723bbe07b05ba4d309857cba03afd",
       "ownerVerified": false,
       "receiptNetUSDApprox": 415009.73,
-      "balanceSnapshotUSDApprox": 434977.44,
+      "balanceSnapshotUSDApprox": 428345.25,
       "txProof": [
         {
           "tx": "0x7da55270ab262568ee3e2f00962996660330847b97a4b5ba0ba0b1dc5015fe21",
@@ -28,10 +28,34 @@
           "raw": "9981234129831260000000000"
         }
       ],
-      "firstDetectedUtc": "2026-12-31T23:50:35.134Z",
+      "firstDetectedUtc": "2027-01-01T00:35:50.810Z",
       "blockWindow": {
         "from": 142542338,
         "to": 142545509
+      },
+      "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
+    },
+    {
+      "symbol": "STBL",
+      "chain": "bsc",
+      "address": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
+      "ownerVerified": false,
+      "receiptNetUSDApprox": 13458.3,
+      "balanceSnapshotUSDApprox": 13458.3,
+      "txProof": [
+        {
+          "tx": "0x35e8316a1d629a969b5c67228f493fc2b6d5e34513e9d4410b5784286cbc4ab9",
+          "block": 142653826,
+          "logIndex": 223,
+          "from": "0xbdaedf327f5bc552a8479326562f6efeab2d8d96",
+          "to": "0x6455327f820edd69c4cd665b995e0fec679d7f9e",
+          "raw": "993966000000000000000000"
+        }
+      ],
+      "firstDetectedUtc": "2027-01-01T00:35:50.810Z",
+      "blockWindow": {
+        "from": 142653344,
+        "to": 142656435
       },
       "caveat": "Receipt net positive + current EOA token holdings. These need not be the same tokens, wallet owner UNKNOWN, trade/custody intent UNVERIFIED."
     },
@@ -41,7 +65,7 @@
       "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
       "ownerVerified": false,
       "receiptNetUSDApprox": 21192.16,
-      "balanceSnapshotUSDApprox": 39103.78,
+      "balanceSnapshotUSDApprox": 38856.64,
       "txProof": [
         {
           "tx": "0x3b0077938f210cbe0c4539d9e00e097c1646ce9a13ce2ce020ac25fb888dd603",
@@ -52,7 +76,7 @@
           "raw": "1342465753424657534246574"
         }
       ],
-      "firstDetectedUtc": "2026-12-31T23:50:35.134Z",
+      "firstDetectedUtc": "2027-01-01T00:35:50.810Z",
       "blockWindow": {
         "from": 141096275,
         "to": 141099506
@@ -61,11 +85,11 @@
     }
   ],
   "counts": {
-    "newRecipients": 32,
-    "oneShotLargeEoaReceipts": 2,
-    "trackedEOAs": 120,
-    "contractCandidatesSkipped": 28,
-    "codeReads": 116,
+    "newRecipients": 42,
+    "oneShotLargeEoaReceipts": 3,
+    "trackedEOAs": 114,
+    "contractCandidatesSkipped": 35,
+    "codeReads": 111,
     "failedRPC": 0,
     "qualifiedPersistence": 0,
     "excludedKnownCustodyCandidates": 4
@@ -80,20 +104,20 @@
     {
       "symbol": "APR",
       "chain": "bsc",
-      "address": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+    },
+    {
+      "symbol": "CYS",
+      "chain": "bsc",
+      "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
       "reason": "KNOWN_LABELED_CEX_ADDRESS"
     },
     {
-      "symbol": "APR",
-      "chain": "bsc",
-      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
-      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
-    },
-    {
-      "symbol": "BSB",
-      "chain": "bsc",
-      "address": "0x238a358808379702088667322f80ac48bad5e6c4",
-      "reason": "DEX_ROUTER_NOT_INDEPENDENT_HOLDER"
+      "symbol": "TRUST",
+      "chain": "base",
+      "address": "0x4cad1efbfd5f0848e0c3c14fab23f92b2fa81f17",
+      "reason": "BASE_BITGET_DEPOSIT_CUSTODY_RISK_THIRD_PARTY_LABEL"
     }
   ],
   "caveats": [
